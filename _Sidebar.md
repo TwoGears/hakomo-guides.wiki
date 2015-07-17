@@ -1,5 +1,10 @@
+**Intro**
+* [[Initial setup]]
+
 **CSS/Pre-processors**
-* [[Why Guard?]]
+* [[LESS]]
+* [[SASS]]
+* [[Style guide]]
 
 **Javascript**
 
