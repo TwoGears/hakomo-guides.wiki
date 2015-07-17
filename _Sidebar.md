@@ -1,34 +1,51 @@
 **Intro**
+
 * [[Initial setup]]
 
 **CSS/Pre-processors**
+
+* [[Style guide]]
 * [[LESS]]
 * [[SASS]]
-* [[Style guide]]
 
 **Javascript**
 
-* [[System Notifications]]
+* [[Style Guide]]
+* [[Usefull Libraries]]
+* [[Angular]]
+* [[React]]
 
 **Front-end tooling**
 
-* [[List of Guard Commands]]
+* [[Gulp]]
 
 **Python**
 
-* [[Understanding Guard]]
+* [[Style Guide]]
+* [[Usefull Libraries]]
 
 **Django**
 
-* [[Shared configurations]]
+* [[Style Guide]]
 
 **GIT**
 
-* [[Use Guard programmatically cookbook]]
+* [[Workflow]]
+* [[Commands]]
+
+**Command Line**
+
+* [[Bash]]
+* [[dotfiles]]
 
 **Hosting/deployment**
 
 * [[Heroku]]
 * [[AWS]]
+* [[GoDaddy]]
 
 **Sublime Text**
+
+* [[Shortcuts]]
+* [[Package Manager]]
+* [[Plugins]]
