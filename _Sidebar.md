@@ -45,7 +45,8 @@
 * [[GoDaddy]]
 
 **Sublime Text**
-
-* [[Shortcuts]]
+* [[Settings]]
+* [[Go To]]
 * [[Package Control]]
 * [[Plugins]]
+* [[Shortcuts]]
