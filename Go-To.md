@@ -1,0 +1,14 @@
+# Go To Anything
+
+Use Go To Anything to open files with only a few keystrokes, and instantly jump to symbols, lines or words.
+
+Type `CMD + P` and type part of a file name to open it. Searches through open folders/projects.  
+Typing `@` at the beginning allows you to jump to symbols (function names, variables, classes, etc.) in the currently open file.
+Typing `#` allows you to jump through words in the file.  
+Typing `:` + line number will take you to that line
+
+You can combine the shortcuts, so typing `foobar:120` may take you to the 120 line of the foobar file, or `baz@maf` may take you the `my_awesome_function` in the bashbaz file.
+
+
+`CMD + R` is shortcut for Jump to Symbol  
+`CTRL + G` is shortcut for Jump to Line
