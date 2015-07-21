@@ -47,5 +47,5 @@
 **Sublime Text**
 
 * [[Shortcuts]]
-* [[Package Manager]]
+* [[Package Control]]
 * [[Plugins]]
