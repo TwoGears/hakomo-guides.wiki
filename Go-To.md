@@ -12,3 +12,6 @@ You can combine the shortcuts, so typing `foobar:120` may take you to the 120 li
 
 `CMD + R` is shortcut for Jump to Symbol  
 `CTRL + G` is shortcut for Jump to Line
+
+# Go To Anything for Settings
+Type `CMD + Shift + P` to search/browse the settings of sublime
