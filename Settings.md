@@ -20,5 +20,4 @@ Some vital settings that can ease your life:
         "trim_trailing_white_space_on_save": true,    
     }
 
-My full settings file [here](asdasd)
-    
+My full settings file [here](https://github.com/TwoGears/hakomo-guides/blob/master/examples/Preferences.sublime-settings)
