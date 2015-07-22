@@ -16,6 +16,10 @@ You can edit all of your keybinding in `Preferences -> Key Bindings - User`
 `CMD + /` - Toggle comment  
 `CMD + Shift + /` - Toggle block comment  
 
+#### Go To
+`CMD + P` - Open file search input  
+`CMD + Shift + P` - Open Command Palette
+
 #### Cursor
 `CMD + Ctrl + up/down` - Move the current line up/down  
 `CMD + up/down/left/right` - Move cursor to begging/end of document, begging/end of line  
