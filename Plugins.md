@@ -1,9 +1,8 @@
-###Sublime Text Plugins
+###Useful Sublime Text Plugins
 
 All plugins are installed from [[Package Control]] by opening the Command Palette `CMD + Shift + P`, searching for the `Package Control: Install Package` command (type `install`), then typing the name of the package in the field and pressing `Enter`.   
 
 **Check github/documentation pages for full installation instructions!**
-
 
 #### 1. Linting
 To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting) in ST, you need:
@@ -15,13 +14,19 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
 - **SublimeLinter-flake8** ([Github](https://github.com/SublimeLinter/SublimeLinter-flake8)): linter for python. Requires `flake8` pip package
 
-#### 2. Sidebar
+#### 2. Emmet
+- **Emmet** ([Github](https://github.com/sergeche/emmet-sublime)) ([Website](http://emmet.io/)) ([Full documentation](http://docs.emmet.io/)): a plugin for text editors helping you create CSS and HTML faster by using abbreviations to write common values saving ridiculous amounts of time along the way.
+![](http://blog.generalassemb.ly/blog/wp-content/uploads/2013/11/sublime-text-3-emmet.gif)
+
+ - [Emmet's hidden power features](http://jordanm.co.uk/2014/07/10/emmets-hidden-power-features.html) (Blog Post) 
+
+#### 3. Sidebar
 
 - **SideBarEnhancements** ([Github](https://github.com/titoBouzout/SideBarEnhancements)): adds  ton of options in the right click context menu of the sidebar (Cut, Copy, Open in Browser, Open With, etc.)
 
 - **SyncedSidebar** ([Github](https://github.com/sobstel/SyncedSideBar)): always highlights the current file, even expanding folders and subfolders to show the one you're editing
 
-#### 3. Syntax
+#### 3. Syntax highlighting
 
 #### 4. Other
 
