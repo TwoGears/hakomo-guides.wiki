@@ -22,9 +22,9 @@ In the Command Palette type `install` to find the command for installing plugins
 ##### Permute Lines
 These commands can be found under `Edit -> Permute Lines` or by typing in the Command Palette  
 
-**Permute Lines: Unique**: Removes all duplicated lines in the currently open file  
-**Permute Lines: Reverse**: Reverses the order of the lines in the currently open file  
-**Permute Lines: Shuffle**: Shuffles lines in the currently open file  
+`Permute Lines: Unique`: Removes all duplicated lines in the currently open file  
+`Permute Lines: Reverse`: Reverses the order of the lines in the currently open file  
+`Permute Lines: Shuffle`: Shuffles lines in the currently open file  
 
 ##### Convert Case
 To transform the selected text to upper, lower or capital case type `convert case` and select the transform you want and hit enter. 
