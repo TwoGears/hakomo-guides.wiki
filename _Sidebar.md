@@ -18,6 +18,7 @@
 **Front-end tooling**
 
 * [[Gulp]]
+* [[Browsersync]]
 
 **Python**
 
