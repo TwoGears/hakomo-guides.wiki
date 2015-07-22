@@ -16,5 +16,13 @@ You can combine the shortcuts, so typing `foobar:120` may take you to the 120 li
 ### Go To Anything for Settings
 Type `CMD + Shift + P` to open **Command Palette** (search/browse the settings of sublime)
 
+#### Package Control
 In the Command Palette type `install` to find the command for installing plugins **Package Control: Install Package**  
+#### Permute Lines
+These commands can be found under `Edit -> Permute Lines` or by typing in the Command Palette  
+
+**Permute Lines: Unique**: Removes all duplicated lines in the currently open file  
+**Permute Lines: Reverse**: Reverses the order of the lines in the currently open file  
+**Permute Lines: Shuffle**: Shuffles lines in the currently open file  
+#### Set syntax
 Type `set syntax` and choose from the language options to set the syntax of the currently open file
