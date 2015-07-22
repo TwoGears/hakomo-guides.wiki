@@ -1,5 +1,6 @@
 **Intro**
 
+* [[Home]]
 * [[Computer setup]]
 * [[Intro to MAC]]
 * [[Misc stuff]]
