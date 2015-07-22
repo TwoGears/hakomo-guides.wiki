@@ -1,4 +1,4 @@
-## General Setup
+### General Setup
 
 - English, US, Eleven-2 pass: eleven2012
 - Don't transfer
@@ -6,7 +6,7 @@
 - fill data, use password, don't leave blank
 - languages: System Preferences->Keyboard->Input Sources->(+)-> Bulgarian phonetic
 
-##Terminal Setup
+### Terminal Setup
 
 - launch terminal:
 - open terminal.txt and copy data. 
@@ -58,13 +58,13 @@ $ heroku accounts:add account_name
 ```
 Now you need to copy-paste the code it gave you to `~/.ssh/config` and also replace the `PATH/TO/PRIVATE/KEY` with the real path to your real new or old key
 
-## Homebrew
+### Homebrew
 ```
 $ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 $ brew doctor
 ```
 
-##Programs:
+### Programs:
 
 General instructions: download, open DMG, drag icon to applications, dbl click applications, drag application in dock. Eject disk, delete dmg.
 - chrome, download english English!!
@@ -76,25 +76,25 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 - utorrent
 - sequelpro
 
-##SourceTree
+### SourceTree
 
 - download sourcetree
 - download license from here
 - run sourcetree: SourceTree->Registration->Import the license
 
 
-##PostGres + Admin
+### PostGres + Admin
 
 - postgresapp.com - download
 - unzip
 - double click, "move to Applications"
 - pgadmin download, open, drag to applications and dock
 
-##NodeJS
+### NodeJS
 
 - nodejs.com: download
 
-##SublimeText 3
+### SublimeText 3
 
 - download sublime 3
 - copy text from: packagecontrol.io/installation
@@ -107,6 +107,6 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 - Preferences>Browse Packages...>user. paste here settigns SublimeLinter.settings
 
 
-## Other
+### Other
 - adobe suite
 - ms Office
