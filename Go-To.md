@@ -1,9 +1,9 @@
-# Go To Anything
+### Go To Anything
 
 Use Go To Anything to open files with only a few keystrokes, and instantly jump to symbols, lines or words.
 
 Type `CMD + P` and type part of a file name to open it. Searches through open folders/projects.  
-Typing `@` at the beginning allows you to jump to symbols (function names, variables, classes, etc.) in the currently open file.
+Typing `@` at the beginning allows you to jump to **symbols** (function names, variables, classes, etc.) in the currently open file.
 Typing `#` allows you to jump through words in the file.  
 Typing `:` + line number will take you to that line
 
@@ -13,5 +13,8 @@ You can combine the shortcuts, so typing `foobar:120` may take you to the 120 li
 `CMD + R` is shortcut for Jump to Symbol  
 `CTRL + G` is shortcut for Jump to Line
 
-# Go To Anything for Settings
-Type `CMD + Shift + P` to search/browse the settings of sublime
+### Go To Anything for Settings
+Type `CMD + Shift + P` to open **Command Palette** (search/browse the settings of sublime)
+
+In the Command Palette type `install` to find the command for installing plugins **Package Control: Install Package**  
+Type `set syntax` and choose from the language options to set the syntax of the currently open file
