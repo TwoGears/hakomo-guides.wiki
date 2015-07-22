@@ -4,13 +4,13 @@
 
 **CSS/Pre-processors**
 
-* [[Style guide]]
+* [[CSS Style guide]]
 * [[LESS]]
 * [[SASS]]
 
 **Javascript**
 
-* [[Style Guide]]
+* [[JS Style Guide]]
 * [[Usefull Libraries]]
 * [[Angular]]
 * [[React]]
@@ -21,12 +21,12 @@
 
 **Python**
 
-* [[Style Guide]]
+* [[Python Style Guide]]
 * [[Usefull Libraries]]
 
 **Django**
 
-* [[Style Guide]]
+* [[Django Style Guide]]
 
 **GIT**
 
