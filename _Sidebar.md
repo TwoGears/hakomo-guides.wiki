@@ -10,7 +10,7 @@
 * [[CSS Style guide]]
 * [[LESS]]
 * [[SASS]]
-* [[Other CSS/Pre-processors Resources]]
+* [[Other CSS/LESS/SASS Resources]]
 
 **Javascript**
 
