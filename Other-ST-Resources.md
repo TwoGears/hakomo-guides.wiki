@@ -1,0 +1,13 @@
+#### Docs
+- [Unofficial documentation](https://sublime-text-unofficial-documentation.readthedocs.org/en/latest/)
+
+#### Email Newsletters
+- [Sublime Text Tips](http://sublimetexttips.com/)
+
+#### Blog Posts
+- [12 Most-Wanted Sublime Text Tips and Tricks](http://www.hongkiat.com/blog/sublime-text-tips/)
+- [Getting Started With Sublime Text 3: 25 Tips, Tricks, And Shortcuts](https://blog.generalassemb.ly/sublime-text-3-tips-tricks-shortcuts/)
+- [Best of Sublime Text 3: Features, Plugins, and Settings](https://scotch.io/bar-talk/best-of-sublime-text-3-features-plugins-and-settings)
+
+#### Books
+- [Sublime Text Power User](https://sublimetextbook.com/)
