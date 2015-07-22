@@ -35,3 +35,5 @@
 `CMD + Option + [1..5]` - Change the layout of the editor  
 `Ctrl + [1..4]` - Jump to group in changed layout  
 `Ctrl + Shift + [1..4]` - Move file to the group  
+
+### Selection
