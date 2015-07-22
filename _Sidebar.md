@@ -15,7 +15,7 @@
 **Javascript**
 
 * [[JS Style Guide]]
-* [[Usefull Libraries]]
+* [[Useful JS Libraries]]
 * [[Angular]]
 * [[React]]
 
@@ -27,11 +27,12 @@
 **Python**
 
 * [[Python Style Guide]]
-* [[Usefull Libraries]]
+* [[Useful Python Libraries]]
 
 **Django**
 
 * [[Django Style Guide]]
+* [[Useful Django Libraries]]
 
 **GIT**
 
