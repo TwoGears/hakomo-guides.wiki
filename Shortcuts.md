@@ -1,4 +1,9 @@
-# Sublime Text Keyboard shortcuts
+### Sublime Text Keyboard shortcuts
+
+You can edit all of your keybinding in `Preferences -> Key Bindings - User`  
+
+***
+
 
 ``CTRL +  ` `` Opens the ST console  
 
@@ -11,29 +16,29 @@
 `CMD + /` - Toggle comment  
 `CMD + Shift + /` - Toggle block comment  
 
-### Cursor
+#### Cursor
 `CMD + Ctrl + up/down` - Move the current line up/down  
 `CMD + up/down/left/right` - Move cursor to begging/end of document, begging/end of line  
 `CMD + Click` - Add a cursor to that position  
 `CMD + Option + Mouse drag` or `Scroll wheel drag` - Adds cursors where the mouse was dragged (column selection)   `Ctrl + Shift + up/down` - Add a cursor to the line above/below  
 
-### Search
+#### Search
 `CMD + F` - Open Search
 `CMD + Shift + F` - Search in files/folders  
 `CMD + Option + F` - Search and Replace  
 
-### Files
+#### Files
 `CMD + W` - Close current file  
 `CMD + N` - Open new file  
 `CMD + Shift + T` - Open the last closed file  
 `CMD + [1..9]` - Switch to the nth tab/file  
 
-### Layout
+#### Layout
 `CMD + Option + [1..5]` - Change the layout of the editor  
 `Ctrl + [1..4]` - Jump to group in changed layout  
 `Ctrl + Shift + [1..4]` - Move file to the group  
 
-### Selection
+#### Selection
 `CMD + L` - Select current line (repeat for next line)  
 `CMD + D` - Select the current word (repeat to select next occurrence of the word)  
 `Ctrl + Shift + W` - Wrap selection in Tag  
