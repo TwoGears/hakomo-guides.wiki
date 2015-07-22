@@ -2,6 +2,7 @@
 
 * [[Computer setup]]
 * [[Intro to MAC]]
+* [[Misc stuff]]
 
 **CSS/Pre-processors**
 
