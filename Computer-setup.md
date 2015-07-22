@@ -1,5 +1,3 @@
-#COMPUTER SETUP
-
 ## General Setup
 
 - English, US, Eleven-2 pass: eleven2012
