@@ -1,6 +1,6 @@
-## Sublime Text Tuning
+### Sublime Text Tuning
 
-### How
+#### How
 User's settings can be edited from:
 >  Preferences > Settings - User
 
@@ -8,7 +8,7 @@ You can also change the default settings from:
 > Preferences > Settings - Default
 Don't do it! They're going to be overwritten when you update ST.
 
-### Examples
+#### Examples
 Some vital settings that can ease your life:
 
     
