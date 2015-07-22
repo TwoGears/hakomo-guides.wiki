@@ -1,5 +1,3 @@
-# INTRO to MAC
-
 - Menu-то е винаги отгоре на всички програми и само се сменя
 - CTRL при мака е CMD (за копи пейст)
 - CTRL+ALT+DELETE  при мака е CMD+option(alt) + ESC
