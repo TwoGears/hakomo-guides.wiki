@@ -8,11 +8,13 @@ All plugins are installed from [[Package Control]] by opening the Command Palett
 To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting) in ST, you need:
 - **SublimeLinter** ([Github](https://github.com/SublimeLinter/SublimeLinter3)) ([Full documentation](http://sublimelinter.readthedocs.org/en/latest/index.html)): provides a framework for linting code. SublimeLinter does not do the linting itself; it acts as a host for linting plugins. The linting plugins themselves usually do not perform linting either; they just act as a bridge between the code you type in Sublime Text and the actual linter.
 
-- **SublimeLinter-jshint** ([Github](https://github.com/SublimeLinter/SublimeLinter-jshint)): linter for Javascript. Requires `jshint` node package
+- **SublimeLinter-jshint** ([Github](https://github.com/SublimeLinter/SublimeLinter-jshint)): linter for Javascript. 
+    - Requires `jshint` node package
 
 - **SublimeLinter-html-tidy** ([Github](https://github.com/SublimeLinter/SublimeLinter-html-tidy)): linter for html files
 
-- **SublimeLinter-flake8** ([Github](https://github.com/SublimeLinter/SublimeLinter-flake8)): linter for python. Requires `flake8` pip package
+- **SublimeLinter-flake8** ([Github](https://github.com/SublimeLinter/SublimeLinter-flake8)): linter for python. 
+    - Requires `flake8` pip package
 
 #### 2. Emmet
 - **Emmet** ([Github](https://github.com/sergeche/emmet-sublime)) ([Website](http://emmet.io/)) ([Full documentation](http://docs.emmet.io/)): a plugin for text editors helping you create CSS and HTML faster by using abbreviations to write common values saving ridiculous amounts of time along the way.
@@ -20,13 +22,22 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
  - [Emmet's hidden power features](http://jordanm.co.uk/2014/07/10/emmets-hidden-power-features.html) (Blog Post) 
 
-#### 3. Sidebar
+#### 4. LESS
+- **sublime-less2css** ([Github](https://github.com/timdouglas/sublime-less2css)): a plugin to compile less files to css on save. 
+    - Requires `lessc` node package. 
+    - Use [these settings](https://github.com/TwoGears/hakomo-guides/blob/master/examples/less2css.sublime-settings)
+- **LESS** ([Github](https://github.com/danro/Less-sublime)): provides syntax highlighting for `.less` files.
+
+#### 3. Django
+
+- **Djaneiro** ([Github](https://github.com/squ1b3r/Djaneiro)): provides syntax highlighting, snippets and completions for django
+
+#### 4. Sidebar
 
 - **SideBarEnhancements** ([Github](https://github.com/titoBouzout/SideBarEnhancements)): adds  ton of options in the right click context menu of the sidebar (Cut, Copy, Open in Browser, Open With, etc.)
 
 - **SyncedSidebar** ([Github](https://github.com/sobstel/SyncedSideBar)): always highlights the current file, even expanding folders and subfolders to show the one you're editing
 
-#### 3. Syntax highlighting
 
 #### 4. Other
 
