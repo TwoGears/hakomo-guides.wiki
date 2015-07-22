@@ -47,4 +47,4 @@ You can edit all of your keybinding in `Preferences -> Key Bindings - User`
 `CMD + L` - Select current line (repeat for next line)  
 `CMD + D` - Select the current word (repeat to select next occurrence of the word)  
 `Ctrl + Shift + W` - Wrap selection in Tag  
-`Ctrl + W` - Wrap selection using Emmet expressions (**If using Emmet**)
+`Ctrl + W` - Wrap selection using Emmet expressions (**If using [[Emmet|Plugins#2-emmet]]**)
