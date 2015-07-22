@@ -1,4 +1,4 @@
-# Sublime Text Tuning
+## Sublime Text Tuning
 
 ### How
 User's settings can be edited from:
