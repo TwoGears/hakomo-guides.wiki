@@ -54,4 +54,4 @@
 * [[Package Control]]
 * [[Plugins]]
 * [[Shortcuts]]
-* [[Other Resources]]
+* [[Other ST Resources]]
