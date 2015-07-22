@@ -14,11 +14,9 @@
 ### Cursor
 `CMD + Ctrl + up/down` - Move the current line up/down  
 `CMD + up/down/left/right` - Move cursor to begging/end of document, begging/end of line  
-`CMD + L` - Select current line (repeat for next line)  
 `CMD + Click` - Add a cursor to that position  
 `CMD + Option + Mouse drag up/down` - Adds cursors where the mouse was dragged   
 `Ctrl + Shift + up/down` - Add a cursor to the line above/below  
-`CMD + D` - Select the current word (repeat to select next occurrence of the word)  
 
 ### Search
 `CMD + F` - Open Search
@@ -37,3 +35,7 @@
 `Ctrl + Shift + [1..4]` - Move file to the group  
 
 ### Selection
+`CMD + L` - Select current line (repeat for next line)  
+`CMD + D` - Select the current word (repeat to select next occurrence of the word)  
+`Ctrl + Shift + W` - Wrap selection in Tag  
+`Ctrl + W` - Wrap selection using Emmet expressions (**If using Emmet**)
