@@ -24,5 +24,9 @@ These commands can be found under `Edit -> Permute Lines` or by typing in the Co
 **Permute Lines: Unique**: Removes all duplicated lines in the currently open file  
 **Permute Lines: Reverse**: Reverses the order of the lines in the currently open file  
 **Permute Lines: Shuffle**: Shuffles lines in the currently open file  
+
 #### Set syntax
 Type `set syntax` and choose from the language options to set the syntax of the currently open file
+
+#### File operations
+Type `file` in the Command Palette, while there's an open folder or project, to reveal all file operations
