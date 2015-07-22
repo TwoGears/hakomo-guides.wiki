@@ -1,6 +1,6 @@
 **Intro**
 
-* [[Initial setup]]
+* [[Computer setup]]
 * [[Intro to MAC]]
 
 **CSS/Pre-processors**
