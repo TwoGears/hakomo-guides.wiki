@@ -49,3 +49,10 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
 - **Origami** ([Github](https://github.com/SublimeText/Origami)): a better way of handling layout (split panes) in Sublime Text.
     - uses `CMD + K` shortcut or Command Palette commands (typing `org` or `ori`, `origami` will find the commands)
+
+- **JSCSFormatter** ([Github](https://github.com/TheSavior/SublimeJSCSFormatter)) ([JSCS website](http://jscs.info/)): autoformats javascript code according to JSCS configuration files.
+    - Requires `jscs` node package
+    - After installation, **[[if you have changed npm's directory for global packages|NodeJS and NPM]]** edit the User settings of the plugin `Preferences -> Package Settings -> JSCSFormatter` to change the `jscs_path -> osx` to `"/Users/{your username}/npm/bin/jscs"`: [example](https://github.com/TwoGears/hakomo-guides/blob/master/examples/JSCS-Formatter.sublime-settings). Also don't set `"format_on_save"` to `true`, because it's annoying (pops up an error message if you don't have a `.jscsrc` file and it doesn't matter what type is the file, like .py or whatever)
+   - To use the formatter in a project, you have to have a `.jscsrc` file in the projects directory. Use [this file](https://github.com/TwoGears/hakomo-guides/blob/master/examples/.jscsrc) which is based on this [[JS Style Guide]]
+   - To further clarify, read [this article](https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8?__s=efwmbidfaepxijjtu7us) on medium.com about auto-formatting
+   
