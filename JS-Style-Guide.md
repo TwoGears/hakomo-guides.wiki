@@ -1,8 +1,3 @@
-#JavaScript Style Guide
-
-[Go Back](https://github.com/TwoGears/tg-guides/tree/master/)
-
-
 ##Table Of Contents
 1. [Variables](#variables)
 2. [Conditional Expressions](#conditionals)
