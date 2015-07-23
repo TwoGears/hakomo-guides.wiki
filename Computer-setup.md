@@ -100,6 +100,7 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 - install [[Package Control]]
 - install [[Plugins]] (Emmet, Linters, LESS Compiler/syntax, others)
 - tune the editor by editing the [[Settings]]
+- get familiar with ST by reading [[Other ST Resources]]
 
 
 ### Other
