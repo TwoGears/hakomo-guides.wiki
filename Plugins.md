@@ -46,3 +46,6 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
 - **FindKeyConflicts** ([Github](https://github.com/skuroda/FindKeyConflicts)): assists in finding key conflicts between various plugins.
     - Commands are in the `Command Palette`. Type `key conflicts` and choose.
+
+- **Origami** ([Github](https://github.com/SublimeText/Origami)): a better way of handling layout (split panes) in Sublime Text.
+    - uses `CMD + K` shortcut or Command Palette commands (typing `org` or `ori`, `origami` will find the commands)
