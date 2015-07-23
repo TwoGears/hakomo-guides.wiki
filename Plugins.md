@@ -41,6 +41,16 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
 #### 5. Other
 
+- **DocBlockr** ([Github](https://github.com/spadgos/sublime-jsdocs)): code completion for comment blocks.
+    - auto-completes (on tab) `/**` to  
+
+      ```javascript
+      /**  
+        * Without DocBlockr, Sublime Text will not auto-complete this sort of  
+        * comment block.  
+        */  
+      ```
+
 - **ColorHighlighter** ([Github](https://github.com/Monnoroch/ColorHighlighter/blob/master/README.md)): previews color values by underlaying the selected hex codes in different styles. Also works with less/sass variables and adds a color picker and color format converter to easily modify colors.
 ![](https://camo.githubusercontent.com/e13f5346a650e7e3fc2269fd4de3904d78c8fd1e/687474703a2f2f692e696d6775722e636f6d2f55506d456b30392e706e67)
 
