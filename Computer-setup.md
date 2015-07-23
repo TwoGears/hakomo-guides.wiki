@@ -94,17 +94,12 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 
 - nodejs.com: download
 
-### SublimeText 3
+### Sublime Text 3
 
-- download sublime 3
-- copy text from: packagecontrol.io/installation
-- CTRL+~ for console in sublime, paste and enter
-- reopen sublime
-- SHIFT+CMD+P-> install package
-- "emmet", "less", "less2css", "sublimelinter", "Sublimelinter-jshint", "sublimelinter-flake8" 
-- Preferences>Package Setting>less2css>settings user:
-- restart sublime
-- Preferences>Browse Packages...>user. paste here settigns SublimeLinter.settings
+- download [Sublime Text 3](http://www.sublimetext.com/3)
+- install [[Package Control]]
+- install [[Plugins]] (Emmet, Linters, LESS Compiler/syntax, others)
+- tune the editor by editing the [[Settings]]
 
 
 ### Other
