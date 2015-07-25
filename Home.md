@@ -2,4 +2,5 @@
 
 # Choose a topic from the right ->
 
-Feel free to edit/add new pages.
+**Feel free to add/edit pages.**  
+**To contribute, you need to learn some [markdown](http://learnxinyminutes.com/docs/markdown/).**
