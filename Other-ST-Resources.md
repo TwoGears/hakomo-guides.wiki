@@ -12,3 +12,4 @@
 
 #### Books
 - [Sublime Text Power User](https://sublimetextbook.com/)
+- [Sublime Productivity](https://leanpub.com/sublime-productivity/c/AwxSWkV2wxpd)
