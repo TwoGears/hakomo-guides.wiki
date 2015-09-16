@@ -14,7 +14,7 @@ You can edit all of your keybinding in `Preferences -> Key Bindings - User`
 `Shift + Tab` - De-indent  
 
 `CMD + /` - Toggle comment  
-`CMD + Shift + /` - Toggle block comment  
+`CMD + Shift or Option + /` - Toggle block comment  
 
 #### Go To
 `CMD + P` - Open file search input  
