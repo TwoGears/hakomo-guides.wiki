@@ -27,7 +27,7 @@
 
 **Hybrid mobile development**
 
-* [[Ionic]]
+* [[Ionic cheatsheet]]
 * [[Cordova]]
 
 **Python**
