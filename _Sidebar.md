@@ -25,7 +25,7 @@
 * [[Gulp]]
 * [[Browsersync]]
 
-**Hybrid mobile development
+**Hybrid mobile development**
 
 * [[Ionic]]
 
