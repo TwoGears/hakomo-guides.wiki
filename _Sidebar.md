@@ -25,6 +25,10 @@
 * [[Gulp]]
 * [[Browsersync]]
 
+**Hybrid mobile development
+
+* [[Ionic]]
+
 **Python**
 
 * [[Python Style Guide]]
