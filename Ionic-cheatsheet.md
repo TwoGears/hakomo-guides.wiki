@@ -6,13 +6,16 @@
     - Blogs that write about Ionic:
         - http://www.joshmorony.com/category/ionic-tutorials/
         - http://mcgivery.com/
+        - http://www.nikola-breznjak.com/blog/
    - Usefull blog articles
         - Good Getting started tutorial: https://thinkster.io/ionic-framework-tutorial/
         - Comprehensive list of tutorials: http://mcgivery.com/100-ionic-framework-resources/
+        - Performance: http://julienrenaux.fr/2015/08/24/ultimate-angularjs-and-ionic-performance-cheat-sheet/
+        - Tips: http://www.sitepoint.com/5-ionic-app-development-tips-tricks/
 - **About Angular**
    - [[Angular]] section
 
-#### CLI commands: 
+### CLI commands: 
 - _To list all ionic commands_: `ionic`. 
 - _To list all commands with useful information_: `ionic --help`
 - _Start a new project_: `ionic start [appName] [starterTemplate]`
@@ -36,13 +39,21 @@
 - _Save project state_: `ionic state save`
 - _Restore project state_: `ionic state restore`
     
-#### Project structure
+### Testing
+- Jasmine, Karma, Protractor [TODO]
+
+### Ionic Plugins
+- Ionic market: http://market.ionic.io/
+- ngCordova: http://ngcordova.com/
+- Forms: http://docs.angular-formly.com/
+- List of must-have plugins: http://www.gajotres.net/must-have-plugins-for-ionic-framework/
+
+### Cordova Plugins
+
+### Project structure
 - [TODO]
 
-#### Gulp tasks
-- [Example gulpfile.js](https://github.com/TwoGears/hakomo-guides/blob/master/examples/ionic/gulpfile.js)  
-
-#### Debugging:
+### Debugging:
 - **Fast** (in the beginning)
     - `ionic serve`
     - Chrome Developer Tools
@@ -65,10 +76,10 @@
                 `export PATH="/Users/[username]/Library/Android/sdk/tools:$PATH"`  
                 `export PATH="/Users/[username]/Library/Android/sdk/platform-tools:$PATH"`
 
-#### Common problems:
+### Common problems:
 - "No Content-Security-Policy meta tag found. Please add one when using the cordova-plugin-whitelist plugin." `[TODO]`      
     
-#### Troubleshooting:
+### Troubleshooting:
 - Search Ionic forums: http://forum.ionicframework.com/
 - Ionic github repo issues: http://github.com/driftyco/ionic/issues
 - ngCordova issues: https://github.com/driftyco/ng-cordova/issues
