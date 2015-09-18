@@ -39,6 +39,9 @@
 #### Project structure
 - [TODO]
 
+#### Gulp tasks
+- [Example gulpfile.js](https://github.com/TwoGears/hakomo-guides/blob/master/examples/ionic/gulpfile.js)  
+
 #### Debugging:
 - **Fast** (in the beginning)
     - `ionic serve`
