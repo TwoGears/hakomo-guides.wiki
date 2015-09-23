@@ -50,6 +50,11 @@
 
 ### Cordova Plugins
 
+### Ionic/Angular Modules
+- Local Storage: [angular-local-storage](https://github.com/grevory/angular-local-storage)
+- Forms: [Angular Formly + Ionic Templates](https://github.com/formly-js/angular-formly-templates-ionic)
+- Input tags: [ngTagsInput](https://github.com/mbenford/ngTagsInput)  
+
 ### Project structure
 - [TODO]
 
