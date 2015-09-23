@@ -46,14 +46,14 @@
 - Ionic market: http://market.ionic.io/
 - ngCordova: http://ngcordova.com/
 - Forms: http://docs.angular-formly.com/
-- List of must-have plugins: http://www.gajotres.net/must-have-plugins-for-ionic-framework/
+- List of must-have plugins: http://www.gajotres.net/must-have-plugins-for-ionic-framework/  
+- **Plugins to use**:
+   - Local Storage: [angular-local-storage](https://github.com/grevory/angular-local-storage)
+   - Forms: [Angular Formly + Ionic Templates](https://github.com/formly-js/angular-formly-templates-ionic)
+   - Input tags: [ngTagsInput](https://github.com/mbenford/ngTagsInput)  
 
 ### Cordova Plugins
-
-### Ionic/Angular Modules
-- Local Storage: [angular-local-storage](https://github.com/grevory/angular-local-storage)
-- Forms: [Angular Formly + Ionic Templates](https://github.com/formly-js/angular-formly-templates-ionic)
-- Input tags: [ngTagsInput](https://github.com/mbenford/ngTagsInput)  
+- [TODO]
 
 ### Project structure
 - [TODO]
