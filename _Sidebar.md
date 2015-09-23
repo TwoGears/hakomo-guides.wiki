@@ -63,3 +63,7 @@
 * [[Plugins]]
 * [[Shortcuts]]
 * [[Other ST Resources]]
+
+**Testing**
+
+* [[Software Comparison]]
