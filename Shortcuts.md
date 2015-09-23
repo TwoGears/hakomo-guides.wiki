@@ -23,7 +23,8 @@ You can edit all of your keybinding in `Preferences -> Key Bindings - User`
 #### Cursor
 `CMD + Ctrl + up/down` - Move the current line up/down  
 `CMD + up/down/left/right` - Move cursor to begging/end of document, begging/end of line  
-`CMD + Option + left/right` - Move cursor from word to word  
+`CMD + Option + left/right` - Change active tab to the next/previous tab  
+`Alt + left/right` - Move cursor from word to word  
 `CMD + Click` - Add a cursor to that position  
 `CMD + Option + Mouse drag` or `Scroll wheel drag` - Adds cursors where the mouse was dragged (column selection)   `Ctrl + Shift + up/down` - Add a cursor to the line above/below  
 `CTRL + M` - jump to matching open or close bracket  
