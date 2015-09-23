@@ -66,6 +66,5 @@
 
 **Testing**
 
-* [[Software Comparison]]
 * [[Bug Tracking Systems Comparison]]
 * [[Tools]]
