@@ -1,13 +1,13 @@
 * [Comparison of issue-tracking systems](https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems)
 
-| BTS         | Pro's  | Con's     | Price  |  
-|-------------|--------|-----------|--------|
-| Jira/Zephyr |        |           | $10/mo |
-| Spiratest   ||||
-| Bugzilla    |        |           |        |  
-| Bug Genie||||
-|Mantis|
-|Trac
-| HP ALM
-|FogBugz
-| IBM Rational ClearQuest
+| BTS         | Description     | Price  |  
+|-------------|------------------------------------------------------------------------------------|-----------|
+| [Jira/Zephyr](https://www.atlassian.com/software/jira) |Provides the complete set of recording,reporting,workflow and other convenience related features; Supports agile projects; A commercial licensed product with many add-ons that support extensibility; Widespread; Easy to use; Mobile version; Have to pay for add-ons | $10/mo |
+| [Spiratest](https://www.inflectra.com/SpiraTest/)|Create, edit and execute test-cases with rich text editing; Support for templated and data-driven test cases; Orchestrates manual and automated testing; Real-time graphs and reports to help you monitor progress; Track bugs, enhancements, risks and issues; Web-based UI with mobile support; Fully customizable workflows and field values to match your process; Link bugs to test steps during test execution for full test traceability; Available as a hosted service or on-premise install|3 user-$69.99/mo 5 user-$99.99/mo 10 user-$179.99/mo|
+| [Bugzilla](https://www.bugzilla.org/)|Simple to use, web based interface; Completely open sourced and it is free to use; No tests management| Free |  
+| [Bug Genie](http://www.thebuggenie.com/)|a complete Project management and issue tracking tool – which involves defect management to be one of its aspects along with integration with many SCM systems, Project creation and handling features, issue tracking mechanism, integrated wiki and easy to use web interface. Supports Agile projects also||
+|[Mantis](http://www.mantisbt.org/)|Simple exterior; Web application, but also has its own mobile version; Implemented in PHP and is free for use|Free| 
+|[Trac](http://trac.edgewall.org/)|Written using Python and is web based; The issues/incidents in Trac are referred to as ‘tickets’|
+|[HP ALM](http://www8.hp.com/us/en/software-solutions/alm-software-development-testing/index.html#.UofvFMSsjlM)|End-to-end test management solution with a robust integrated bug tracking mechanism within it. HP ALM’s bug tracking mechanism is easy, efficient and everything you can ask for. It supports Agile projects too. It is one of the pricey tools available in the market, which continues to be a prime source of criticism along with the fact that it is not very ‘friendly’ with all the web browsers|Paid?|
+|[FogBugz](http://www.fogcreek.com/fogbugz/)|a web based bug tracking system that refers to defects as ‘cases’. It allows you to create, list, assign and work on cases created. Also the project information can be created in terms of milestones so that the progress of the cases can be evaluated against the milestones. Very simple to use and has all the features of essence for sure. Additionally, with FogBugz you can create wikis to be made available for the general public|5 users-$36/m; 10 users-$180/mo| 
+| [IBM Rational ClearQuest](http://www-03.ibm.com/software/products/en/clearquest/)|a client-server based web application that supports defect management process. It provides integration with various automation tools which can be considered an additional feature. Other than that, it has an end-to-end, customizable defect tracking systems|on request|
