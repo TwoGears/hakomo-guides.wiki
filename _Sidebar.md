@@ -68,3 +68,4 @@
 
 * [[Bug Tracking Systems Comparison]]
 * [[Tools]]
+* [[Black-box Test Design Techniques]]
