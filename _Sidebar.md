@@ -68,4 +68,6 @@
 
 * [[Bug Tracking Systems Comparison]]
 * [[Tools]]
+* [[Common Problems (HTML elements)]]
 * [[Black-box Test Design Techniques]]
+* [[Useful links and tutorials]]
