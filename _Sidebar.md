@@ -38,6 +38,7 @@
 **Django**
 
 * [[Django Style Guide]]
+* [[Setting up a Django project]]
 * [[Useful Django Libraries]]
 
 **GIT**
