@@ -1,4 +1,4 @@
-* Decision table testing
+* [[Decision table testing]]
 * [[State Transition Testing]]
 * All-pairs testing
 * [[Equivalence partitioning]]
