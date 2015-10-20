@@ -1,6 +1,6 @@
 * [[Decision table testing]]
 * [[State Transition Testing]]
-* All-pairs testing
+* [[All-pairs testing]]
 * [[Equivalence partitioning]]
 * [[Boundary value analysis]]
 * Cause–effect graph
