@@ -4,4 +4,4 @@
 * [[Equivalence partitioning]]
 * [[Boundary value analysis]]
 * Cause–effect graph
-* Error guessing
+* [[Error guessing]]
