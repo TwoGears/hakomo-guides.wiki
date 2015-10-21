@@ -3,5 +3,5 @@
 * [[All-pairs testing]]
 * [[Equivalence partitioning]]
 * [[Boundary value analysis]]
-* Cause–effect graph
+* [[Cause–effect graph]]
 * [[Error guessing]]
