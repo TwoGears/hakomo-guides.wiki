@@ -25,3 +25,5 @@ Host custom_host_name
   IdentityFile ~/.ssh/yourkey_filename
   IdentitiesOnly yes
 ```
+add the key on shell load: `vim ~/.bash_profile` then add the line `ssh-add ~/.ssh/your_key_name`
+restart shell
