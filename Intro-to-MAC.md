@@ -1,12 +1,12 @@
-- Menu-то е винаги отгоре на всички програми и само се сменя
-- CTRL при мака е CMD (за копи пейст)
-- CTRL+ALT+DELETE  при мака е CMD+option(alt) + ESC
-- има си ALT+TAB => CMD tab
-- CTRL+TAB => CMD+~ сменя различните прозорци на една и съща програма
-- не се минимайзва, а се hide-ва с CMD+H
-- ALT+F4 => CMD+W
-- in Finder, CMD+N нов еxplorer
-- rename => ENTER
+- Menu is always on top, it only changes when you swap programs
+- CTRL on the mac is CMD (for copy paste)
+- CTRL+ALT+DELETE on the mac is CMD+option(alt) + ESC
+- you can use ALT+TAB => CMD tab
+- CTRL+TAB => CMD+~ changes the different windows of the same program (two Chrome windows for example)
+- you don't ever minimize on mac! always use the hide fucntion CMD+H
+- ALT+F4 (closing a window) => CMD+W
+- in Finder, CMD+N gives you the equivalent of new еxplorer
+- rename => ENTER on a file
 - open => CMD+(down arrow)
 - open containing folder => CMD+(up arrow)
 - delete => CMD+delete
