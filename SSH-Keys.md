@@ -5,6 +5,21 @@
 ##### Create ssh key
 `ssh-keygen -t rsa`
 
+##### See active ssh keys
+`ssh-add -l`
+
+##### Activate ssh keys
+`ssh-add ~/.ssh/your_key`
+
+##### Add permanently key to ssh agent
+```
+vim ~/.bash_profile
+```
+and then add line inside and restart terminal
+```
+ssh-add ~/.ssh/your_key
+```
+
 # Heroku
 ##### Add key to heroku
 `heroku keys:add` then `n` then choose key
