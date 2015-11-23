@@ -14,7 +14,7 @@
 - type i, paste, ESC, :wq, ENTER
 
 ```
-$ curl -sL https://raw.githubusercontent.com/djl/vcprompt/master/bin/vcprompt > ~/bin/vcprompt
+- `$ curl -sL https://raw.githubusercontent.com/djl/vcprompt/master/bin/vcprompt > ~/bin/vcprompt`
 $ chmod 755 ~/bin/vcprompt
 $ echo "export PATH=$PATH:~/bin" >>  ~/.bash_profile && source ~/.bash_profile
 
