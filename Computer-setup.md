@@ -14,6 +14,11 @@
     - `$ chmod 755 ~/bin/vcprompt`  
 - **copy `.bash_profile`**
     - `$ curl -sL https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/examples/.bash_profile > ~/.bash_profile`
+
+- **Make a `.profile` file**
+    - `& touch .profile`
+
+- **reload the new `.bash_profile` file**
 - **do magic:**
 ```
 $ echo "export PATH=$PATH:~/bin" >>  ~/.bash_profile && source ~/.bash_profile
