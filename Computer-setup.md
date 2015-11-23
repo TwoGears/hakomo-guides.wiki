@@ -14,12 +14,8 @@
     - `$ chmod 755 ~/bin/vcprompt`  
 - **copy `.bash_profile`**
     - `$ curl -sL https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/examples/.bash_profile > ~/.bash_profile`
-
-```$ vim ~/.bash_profile```
-- type i, paste, ESC, :wq, ENTER
-
+- **do magic:**
 ```
-
 $ echo "export PATH=$PATH:~/bin" >>  ~/.bash_profile && source ~/.bash_profile
 
 $ echo "eval "$(rbenv init -)" >> ~/.bash_profile && source ~/.bash_profile
