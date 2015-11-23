@@ -7,15 +7,19 @@
 - languages: System Preferences->Keyboard->Input Sources->(+)-> Bulgarian phonetic
 
 ### Terminal Setup
+- **launch terminal**
+- **Install vcprompt**
+    - `$ mkdir bin`  
+    - `$ curl -sL https://raw.githubusercontent.com/djl/vcprompt/master/bin/vcprompt > ~/bin/vcprompt`
+    - `$ chmod 755 ~/bin/vcprompt`  
+- **copy `.bash_profile`**
+    - `$ curl -sL https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/examples/.bash_profile > ~/.bash_profile`
 
-- launch terminal:
-- open `.bash_profile` and copy data. 
 ```$ vim ~/.bash_profile```
 - type i, paste, ESC, :wq, ENTER
 
 ```
-- `$ curl -sL https://raw.githubusercontent.com/djl/vcprompt/master/bin/vcprompt > ~/bin/vcprompt`
-$ chmod 755 ~/bin/vcprompt
+
 $ echo "export PATH=$PATH:~/bin" >>  ~/.bash_profile && source ~/.bash_profile
 
 $ echo "eval "$(rbenv init -)" >> ~/.bash_profile && source ~/.bash_profile
