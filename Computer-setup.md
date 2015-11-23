@@ -9,7 +9,7 @@
 ### Terminal Setup
 
 - launch terminal:
-- open terminal.txt and copy data. 
+- open .bash_profile and copy data. 
 ```$ vim ~/.bash_profile```
 - type i, paste, ESC, :wq, ENTER
 
