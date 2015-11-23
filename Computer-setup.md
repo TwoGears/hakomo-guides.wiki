@@ -15,24 +15,21 @@
 - **copy `.bash_profile`**
     - `$ curl -sL https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/examples/.bash_profile > ~/.bash_profile`
 
-- **Make a `.profile` file**
+- **make a `.profile` file**
     - `& touch .profile`
 
 - **reload the new `.bash_profile` file**
-- **do magic:**
-```
-$ echo "export PATH=$PATH:~/bin" >>  ~/.bash_profile && source ~/.bash_profile
+    - `$ source ~/.bash_profile`
 
-$ echo "eval "$(rbenv init -)" >> ~/.bash_profile && source ~/.bash_profile
+- **make your projects folder (www):**
+    - `$ mkdir ~/www`
 
-$ cd ~
-$ mkdir www
-
-$ mkdir .ssh
-$ ssh-keygen -t rsa -C "your_email@example.com"
-$ echo "ssh-add ~/.ssh/id_rsa" >>  ~/.bash_profile && source ~/.bash_profile
-
-```
+- **setup ssh**
+    ```
+    $ mkdir .ssh
+    $ ssh-keygen -t rsa -C "your_email@example.com"
+    $ echo "ssh-add ~/.ssh/id_rsa" >>  ~/.bash_profile && source ~/.bash_profile
+    ``` 
 
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
@@ -46,8 +43,8 @@ $ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-t
 
 ### PIP and Python
 
-- download https://bootstrap.pypa.io/get-pip.py
-```$ sudo python get-pip.py```  
+- download https://bootstrap.pypa.io/get-pip.py  
+- ```$ sudo python get-pip.py```  
 - ```$ sudo pip install flake8 virtualenv```  
 
 
