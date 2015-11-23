@@ -32,25 +32,25 @@ $ echo "ssh-add ~/.ssh/id_rsa" >>  ~/.bash_profile && source ~/.bash_profile
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
 
-Node and Javascript:
+### Node and Javascript:
 ```
 $ sudo npm install -g less jshint gulp cordova ionic
 
 $ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-text/jshint.rc > ~/www/jshint.rc
 ```
 
-##PIP and Python
+### PIP and Python
 
 - download https://bootstrap.pypa.io/get-pip.py
 ```$ sudo python get-pip.py```  
 - ```$ sudo pip install flake8 virtualenv```  
 
 
-## Command Line Tools
+### Command Line Tools
 ```$ gcc```  
 then click install or get XCODE
 
-## Multiple heroku accounts
+### Multiple heroku accounts
 ```
 $ heroku plugins:install git://github.com/ddollar/heroku-accounts.git
 $ heroku accounts:add account_name
