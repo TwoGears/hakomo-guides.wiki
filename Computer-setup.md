@@ -27,31 +27,30 @@ $ mkdir .ssh
 $ ssh-keygen -t rsa -C "your_email@example.com"
 $ echo "ssh-add ~/.ssh/id_rsa" >>  ~/.bash_profile && source ~/.bash_profile
 
-$ sudo pip install virtualenv
 ```
 
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
 
-Preparation:
+Node and Javascript:
 ```
-$ sudo npm install -g less
-$ sudo pip install flake8
-$ sudo npm install -g jshint
-$ sudo npm install -g gulp
-$ curl https://raw.githubusercontent.com/TwoGears/tg-guides/master/sublime-text/jshint.rc > ~/www/jshint.rc
+$ sudo npm install -g less jshint gulp cordova ionic
+
+$ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-text/jshint.rc > ~/www/jshint.rc
 ```
 
-Command Line Tools
-```$ gcc```
-then click install or get XCODE
-
-##PIP
+##PIP and Python
 
 - download https://bootstrap.pypa.io/get-pip.py
-```$ sudo python get-pip.py```
+```$ sudo python get-pip.py```  
+- ```$ sudo pip install flake8 virtualenv```  
 
-## Heroku accounts for multiple heroku accounts
+
+## Command Line Tools
+```$ gcc```  
+then click install or get XCODE
+
+## Multiple heroku accounts
 ```
 $ heroku plugins:install git://github.com/ddollar/heroku-accounts.git
 $ heroku accounts:add account_name
