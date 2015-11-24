@@ -30,6 +30,8 @@
     $ ssh-keygen -t rsa -C "your_email@example.com"
     $ echo "ssh-add ~/.ssh/id_rsa" >>  ~/.bash_profile && source ~/.bash_profile
     ``` 
+    Now you need to copy-paste the code it gave you to `~/.ssh/config` and also replace the `PATH/TO/PRIVATE/KEY` with the real path to your real new or old key  
+
 
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
@@ -43,8 +45,8 @@ $ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-t
 
 ### PIP and Python
 
-- download https://bootstrap.pypa.io/get-pip.py  
-- ```$ sudo python get-pip.py```  
+- download https://bootstrap.pypa.io/get-pip.py to the desktop  
+- ```$ sudo python ~/Desktop/get-pip.py```  
 - ```$ sudo pip install flake8 virtualenv```  
 
 
@@ -52,12 +54,6 @@ $ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-t
 ```$ gcc```  
 then click install or get XCODE
 
-### Multiple heroku accounts
-```
-$ heroku plugins:install git://github.com/ddollar/heroku-accounts.git
-$ heroku accounts:add account_name
-```
-Now you need to copy-paste the code it gave you to `~/.ssh/config` and also replace the `PATH/TO/PRIVATE/KEY` with the real path to your real new or old key
 
 ### Homebrew
 ```
