@@ -60,6 +60,7 @@
 
 **iOS**
 * [[Certificates and Provisioning Profiles]]
+* [[TestFlight]]
 
 **Sublime Text**
 * [[Settings]]
