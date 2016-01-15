@@ -28,7 +28,7 @@
 **Mobile applications with Ionic Framework**
 
 * [[Ionic cheatsheet]]
-* [[Ionic seed]]
+* [Ionic seed](https://github.com/TwoGears/ionic-seed)
 
 **Python**
 
