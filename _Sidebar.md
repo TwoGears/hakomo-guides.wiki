@@ -25,10 +25,10 @@
 * [[Gulp]]
 * [[Browsersync]]
 
-**Hybrid mobile development**
+**Mobile applications with Ionic Framework**
 
 * [[Ionic cheatsheet]]
-* [[Cordova]]
+* [[Ionic seed]]
 
 **Python**
 
