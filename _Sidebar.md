@@ -32,7 +32,7 @@
 
 **Python**
 
-* [[Python Style Guide]]
+* [Python Style Guide (pep 0008)](https://www.python.org/dev/peps/pep-0008/)
 * [[Useful Python Libraries]]
 
 **Django**
