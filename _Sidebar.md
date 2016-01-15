@@ -58,6 +58,9 @@
 * [[AWS]]
 * [[GoDaddy]]
 
+**Android**
+* [[Publishing on Android]]
+
 **iOS**
 * [[Certificates and Provisioning Profiles]]
 * [[TestFlight]]
