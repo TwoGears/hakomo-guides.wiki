@@ -37,7 +37,7 @@
 
 **Django**
 
-* [[Django Style Guide]]
+* [Django Style Guide](https://docs.djangoproject.com/en/1.8/internals/contributing/writing-code/coding-style/)
 * [[Setting up a Django project]]
 * [[Useful Django Libraries]]
 
@@ -59,7 +59,7 @@
 * [[GoDaddy]]
 
 **Android**
-* [[Publishing on Android]]
+* [Publishing on Android](http://ionicframework.com/docs/guide/publishing.html)
 
 **iOS**
 * [[Certificates and Provisioning Profiles]]
