@@ -32,6 +32,8 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
 - **Djaneiro** ([Github](https://github.com/squ1b3r/Djaneiro)): provides syntax highlighting, snippets and completions for django
 
+- **Jinja2 Better Syntax** ([Github](https://github.com/kudago/jinja2-tmbundle)): adds support for jinja2 templates syntax
+
 #### 4. Sidebar
 
 - **SideBarEnhancements** ([Github](https://github.com/titoBouzout/SideBarEnhancements)): adds  ton of options in the right click context menu of the sidebar (Cut, Copy, Open in Browser, Open With, etc.)
@@ -40,6 +42,8 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
 
 
 #### 5. Other
+
+- **AutoFileName** ([Github](https://github.com/BoundInCode/AutoFileName)): autocompletes file names  
 
 - **DocBlockr** ([Github](https://github.com/spadgos/sublime-jsdocs)): code completion for comment blocks.
     - auto-completes (on tab) `/**` to  
@@ -64,5 +68,13 @@ To use code [linting](http://stackoverflow.com/questions/8503559/what-is-linting
     - Requires `jscs` node package
     - After installation, **[[if you have changed npm's directory for global packages|NodeJS and NPM]]** edit the User settings of the plugin `Preferences -> Package Settings -> JSCSFormatter` to change the `jscs_path -> osx` to `"/Users/{your username}/npm/bin/jscs"`: [example](https://github.com/TwoGears/hakomo-guides/blob/master/examples/JSCS-Formatter.sublime-settings). Also don't set `"format_on_save"` to `true`, because it's annoying (pops up an error message if you don't have a `.jscsrc` file and it doesn't matter what type is the file, like .py or whatever)
    - To use the formatter in a project, you have to have a `.jscsrc` file in the projects directory. Use [this file](https://github.com/TwoGears/hakomo-guides/blob/master/examples/.jscsrc) which is based on this [[JS Style Guide]]
-   - To further clarify, read [this article](https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8?__s=efwmbidfaepxijjtu7us) on medium.com about auto-formatting
-   
+   - To further clarify, read [this article](https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8?__s=efwmbidfaepxijjtu7us) on medium.com about auto-formatting  
+
+- **PlainNotes** ([Github](https://github.com/aziz/PlainNotes)): notes for Sublime Text  
+
+- **PlainTasks** ([Github](https://github.com/aziz/PlainTasks)): todo lists for Sublime Text with lots of keybindings
+
+#### 6. Themes
+
+- **Predawn** ([Github](https://github.com/jamiewilson/predawn)):
+  ![](https://camo.githubusercontent.com/dbffcaf6934a096a85b7ad2a6a9c5deb40835741/687474703a2f2f692e696d6775722e636f6d2f723642314578642e706e67)
