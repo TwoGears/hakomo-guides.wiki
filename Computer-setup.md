@@ -35,32 +35,6 @@
 
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
-
-### Node and Javascript:
-```
-$ sudo npm install -g less jshint gulp cordova ionic
-
-$ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-text/jshint.rc > ~/www/jshint.rc
-```
-
-### PIP and Python
-
-- download https://bootstrap.pypa.io/get-pip.py to the desktop  
-- ```$ sudo python ~/Desktop/get-pip.py```  
-- ```$ sudo pip install flake8 virtualenv```  
-
-
-### Command Line Tools
-```$ gcc```  
-then click install or get XCODE
-
-
-### Homebrew
-```
-$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-$ brew doctor
-```
-
 ### Programs:
 
 General instructions: download, open DMG, drag icon to applications, dbl click applications, drag application in dock. Eject disk, delete dmg.
@@ -89,7 +63,7 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 
 ### NodeJS
 
-- nodejs.com: download
+- [nodejs.com](https://nodejs.org/en/): download the latest stable version and install it
 
 ### Sublime Text 3
 
@@ -99,6 +73,32 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 - tune the editor by editing the [[Settings]]
 - get familiar with ST by reading [[Other ST Resources]]
 
+### Node packages:
+```
+$ sudo npm install -g jshint gulp cordova ionic ios-sim browsersync bower
+```
+Config for jshint. Put it in `www`, to be accessible for all projects
+```
+$ curl https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/sublime-text/jshint.rc > ~/www/jshint.rc
+```
+
+### PIP and Python
+
+- download https://bootstrap.pypa.io/get-pip.py to the desktop  
+- ```$ sudo python ~/Desktop/get-pip.py```  
+- ```$ sudo pip install flake8 virtualenv```  
+
+
+### Command Line Tools
+```$ gcc```  
+then click install or get XCODE
+
+
+### Homebrew
+```
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+$ brew doctor
+```
 
 ### Other
 - adobe suite
