@@ -75,7 +75,7 @@ General instructions: download, open DMG, drag icon to applications, dbl click a
 
 ### Node packages:
 ```
-$ sudo npm install -g jshint gulp cordova ionic ios-sim browsersync bower
+$ sudo npm install -g jshint gulp cordova ionic ios-sim browser-sync bower
 ```
 Config for jshint. Put it in `www`, to be accessible for all projects
 ```
