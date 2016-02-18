@@ -42,7 +42,8 @@
 * [[Useful Django Libraries]]
 
 
-**ASP .NET**
+**Windows**
+* [[Virtual machine]]
 * [[Visual Studio]]
 
 
