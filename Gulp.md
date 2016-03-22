@@ -11,10 +11,38 @@ A tool for automating different front-end tasks like concatenating, minifying, c
 #### 1. Install Gulp globally:
     npm install -g gulp
 
-#### 2. Install Gulp in the project: 
-Go to you project root folder (if its a Django project -> in `static`)  
+#### If you dont have `package.json` already in your root directory, you need to run:
 
-    npm install gulp --save-dev
+    npm init
+
+Keep hitting enter till it is completed
+
+#### put in `.gitignore` the following line:
+
+    node_modules
+
+#### Ignore `node_modules` in sublime: Command Palette...> Edit project and add the `folder_exclude_patterns`. Should look like that:
+
+    {
+        "folders":
+        [
+            {
+                "path": "180franklin",
+                "folder_exclude_patterns":
+                    [
+                        "node_modules"
+                    ]
+            }
+        ]
+    }
+
+
+
+
+#### 2. Install Gulp in the project: 
+Go to you project root folder  
+
+    npm install gulp browser-sync del gulp-autoprefixer gulp-di gulp-minify-css gulp-rename gulp-sass --save-dev
 
 #### 3. Create `gulpfile.js` in the same folder. That's where the tasks are going to be defined:
 
