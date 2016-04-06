@@ -13,7 +13,7 @@
 1. For 'Provisioning Profiles' you should have 'Download' button. Click it to download the profile. 
 
 ### Note for multiple computers on the same account
-In order build apps and put them on phone, you need to have the certificate and public/private keys. If you don't, you will have an error saying your certificate is expired or invalid. To fix this:
+In order to build apps and put them on phone, you need to have the certificate and public/private keys. If you don't, you will have an error saying your certificate is expired or invalid. To fix this:
 
 1. Open Keychain Access on the computer that generated the Certificate Signing Request. In the section 'Keys' you will find the public and private keys for your certificate by the name you used in 'step 3'
 1. right click on public key->Export and write "public_key" and save to desktop
