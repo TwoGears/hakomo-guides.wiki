@@ -1,16 +1,46 @@
-# Development
+# Development and distribution
+
+## App IDs
+To make Provisioning Profiles, you need to have App ID. To make one:  
+
+1. Go to [Certificates, Identifiers & Profiles in Member center](https://developer.apple.com/account/ios/certificate/)
+2. On the left bar go to `App IDs` under `Identifiers`. Click on the plus icon to add new one.
 
 ## Certificates
+1. To generate one (for both development and distribution):
+   1. From Xcode:
+      - Open `Preferences -> Accounts`
+      - Either select the right account or create new and login with the appropriate developer credentials
+      - On the right select the team with 'Agent' role. Click on `View Details...`
+      - In the `Signing Identities` section click `create` on `iOS Development` and `iOS Distribution`
+  
+   2. With Certificate Signing Request;
+      - Open `Keychain Access`, then navigate from the top menu to: `Certificate Assistant -> Request a Certificate from Certificate Authority`
+      - fill `User Email Address` with your apple developer account email
+      - `Common Name` is the name of the certificate and the private and public keys that will be generated for it. Fill with something meaningful.
+      - Select `Saved to disk` for `Request is`
+      - Go to [Member center](https://developer.apple.com/membercenter/index.action)
+      - Go to 'Certificates, Identifiers & Profiles`
+      - Add a new certificate and choose either `iOS App Development` for development or `App Store and Ad Hoc` for distribution
+      - There will be instructions for creating Certificate Signing Request, on the next page. Click `continue`.
+      - Upload the CSR file and continue.
+      - There's no need to download it manually. Xcode has taken care of that.
+   
+## Provisioning Profiles
 
-1. Open Keychain Access, you will need to generate a Certificate Signing Request
-1. Go to Keychain Access->Certificate Assistant->Request a Certificate from Certificate Authority
-1. Write your email, write name of certificate, select Save to file (keys with the same name will be created)
-1. In Member center, go to Certificates, click + sign, select iOS development, choose the Certificate request you selected
-1. Open Xcode, CMD+, to open preferences, then Accounts
-1. Either select the right account or create new and login with the appropriate developer credentials
-1. Select the newly logged or created account, click on 'AGENT' on the bottom and 'Vew Details'
-1. For 'Signing Identities' you should have blank while bellow it you will have 'Create'
-1. For 'Provisioning Profiles' you should have 'Download' button. Click it to download the profile. 
+Provisioning Profiles are what ties the specific devies to this specific certificate. It is basically used to install apps directly through xcode or by sending IPA. If you are distributing through TestFlight, or AppStore, no Devices or Provisioning Profiles required. Since you need to be developing on xcode you need it. 
+
+1. First we need to add devices to allowed list
+1. Open on your phone Safari
+1. Type udid.io on safari, click 'Tap to find UDID', click 'Install' in top-right corner, 'Install' again. Copy UDID
+1. Open [Member Center](https://developer.apple.com/account/ios/certificate/), go to Devices, tap + button to add device, type name and the UDID you just got. 
+1. Add all other devices that need to run the app
+1. Go to Provisioning Profiles 'All'
+1. Click the + and select `iOS Development` or `iOS Distribution`
+1. Select the bundle and the Certificate you created in previous section
+1. All set. you have a provisioning profile
+1. Open Xcode, open preferences CMD+, and then open 'Accounts', select 'Agent' and 'View Details'.
+1. Hit 'Download' on the Provisioning Profile you just created  
 
 ### Note for multiple computers on the same account
 In order to build apps and put them on phone, you need to have the certificate and public/private keys. If you don't, you will have an error saying your certificate is expired or invalid. To fix this:
@@ -23,18 +53,3 @@ In order to build apps and put them on phone, you need to have the certificate a
 1. Double click on the private key to import it (type pass if used)
 
 
-## Provisioning Profiles
-
-Provisioning Profiles are what ties the specific devies to this specific certificate. It is basically used to install apps directly through xcode or by sending IPA. If you are distributing through TestFlight, or AppStore, no Devices or Provisioning Profiles required. Since you need to be developing on xcode you need it. 
-
-1. First we need to add devices to allowed list
-1. Open on your phone Safari
-1. Type udid.io on safari, click 'Tap to find UDID', click 'Install' in top-right corner, 'Install' again. Copy UDID
-1. Open Member Center, go to Devices, tap + button to add device, type name and the UDID you just got. 
-1. Add all other devices that need to run the app
-1. Go to Provisioning Profiles 'All'
-1. Click the + and select iOS Deveopment
-1. Select the bundle and the Certificate you created in previous section
-1. All set. you have a provisioning profile
-1. Open Xcode, open preferences CMD+, and then open 'Accounts', select 'Agent' and 'View Details'.
-1. Hit 'Download' on the Provisioning Profile you just created
