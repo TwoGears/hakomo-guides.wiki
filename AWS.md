@@ -6,6 +6,11 @@ full guide [here](https://devcenter.heroku.com/articles/s3)
 * Make a bucket
    * Navigate to `S3` under `STORAGE & CONTENT DELIVERY`
    * If you don't have a bucket, create one (be sure to create it in the same region as your app)
+   * Add CORS permissions to the bucket:
+      * Select the bucket
+      * Click properties on the right top
+      * Permissions -> Add/Edit Cors Configuration -> Save
+      * Save
 * Credentials
    * For root user
       * Go to [security credential](https://console.aws.amazon.com/iam/home?#security_credential)
