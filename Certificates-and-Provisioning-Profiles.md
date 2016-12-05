@@ -52,4 +52,10 @@ In order to build apps and put them on phone, you need to have the certificate a
 1. Because of bug, public key needs to be imported with terminal, so type `security import ~/Desktop/public_key.pem -k ~/Library/Keychains/login.keychain`
 1. Double click on the private key to import it (type pass if used)
 
+### FAQ ###
+* Why can't I export my certificate into p12?
+A: Because you are in "Certificates" not in "My certificates" section. 
+
+* Why can't i see the certificate in "My Certificate" section?
+A: A certificate appears in this section only if you have the public/private key pair. Those were automatically created when you created the Request For Certificate that needed to be uploaded to developer.apple.com
 
