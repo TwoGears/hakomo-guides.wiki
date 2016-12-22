@@ -63,6 +63,7 @@
 * [[Heroku]]
 * [[AWS]]
 * [[GoDaddy]]
+* [[CloudFlare]]
 
 **Android**
 * [Publishing on Android](http://ionicframework.com/docs/guide/publishing.html)
