@@ -84,6 +84,7 @@
 **Testing**
 
 * [[Bug Tracking Systems Comparison]]
+* [[Templates]]
 * [[Tools]]
 * [[Functional testing]]
 * [[Black-box Test Design Techniques]]
