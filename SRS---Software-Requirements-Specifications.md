@@ -61,3 +61,18 @@ Example(a requirement that might be discovered during the development of the sea
 |**Rationale**|_A user will often search for a word that is part of a sentence, title, heading or other kind of text that is not all-lowercase. The search-and-replace function needs to be aware of that, and give the user the option to ignore it._|
 |**Requirements**|_When a user invokes the search-and-replace function, the software must give the option to do a case-sensitive search.By default, the search will match any text which has the same letters as the search term, even if the case is different. If the user indicates that the search is to be done with case-sensitivity turned on, then the software will only match text in the document where the case is identical to that of the search term. During a search and replace, when the software replaces original text in the document with the replacement text specified by the user, the software retains the case of the original text as follows: If the original text was all uppercase, then the replacement text must be inserted in all uppercase. If the original text was all lowercase, then the replacement text must be inserted in all lowercase. If the original text had the first character uppercase and the rest of the characters lowercase, then the replacement text must reflect this case as well. If the original text was sentence case (where the first letter of each word is uppercase), then the replacement text must be inserted in sentence case. In all other cases, the replacement text should be inserted using the case that was specified by the user._|
 |**References**|_UC-8: Search_|
+
+* **Nonfunctional Requirements**  
+Nonfunctional requirements impose constraints on the design or implementation (such as performance requirements, quality standards or design constraints). 
+Users have implicit expectations about how well the software will work. These characteristics include how easy the software is to use, how quickly it executes, how reliable it is, and how well it behaves when unexpected conditions arise. The nonfunctional requirements define these aspects about the system. (The nonfunctional requirements are sometimes referred to as “non-behavioral requirements” or “software quality attributes”.)
+The nonfunctional requirements should be defined as precisely as possible. Often, this is done by quantifying them. Where possible, the nonfunctional requirements should provide specific measurements which the software must meet. The maximum number of seconds it must take to perform a task, the maximum size of a database on disk, the number of hours per day a system must be available, and the number of concurrent users supported are examples of requirements that the software must implement but do not change its behavior.  
+This section will contain multiple nonfunctional requirements, enough to define all of the performance and quality attributes of the software. Nonfunctional requirements can use the same template as functional requirements (above).  
+  
+Example:
+
+|Name|_NF-7: Performance constraints for search-and-replace_|
+|-------------------|-----------|
+|**Summary**|_The search-and-replace feature must perform a search quickly_|
+|**Rationale**|_If a search is not fast enough, users will avoid using the software._|
+|**Requirements**|_A case-insensitive search-and-replace performed on a 3MB document with twenty 30-character search terms to be replaced with a different 30-character search term must take under 500ms on a 700mhz Pentium III running Microsoft Windows 2000 at 50% CPU load._|
+|**References**|_UC-8: Search_|
