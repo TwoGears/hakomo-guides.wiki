@@ -14,3 +14,20 @@ The definitions section contains any definitions needed to understand the SRS. O
 * **Use Cases**  
 This section contains a set of use cases that describe the external behavior of the software. A use case is a description of a specific interaction that a user may have with the software. Use cases are deceptively simple tools for describing the functionality of the software. 
 A use case is a simple, straightforward tool that can be used to completely describe all of the behavior of a piece of software. It contains a textual description of all of the ways that the intended users could work with the software through its interface. Use cases do not describe any internal workings of the software, nor do they explain how that software will be implemented. They simply show how the steps that the user follows to use the software to do his work. All of the ways that the users interact with the software can be described in this manner.
+
+|Use Case Field Name|Explanation|
+|-------------------|-----------|
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+
+Example:
+
+|||
+|||
+|||
