@@ -37,4 +37,27 @@ Example (a simple search-and-replace function):
 |**Preconditions**|_A document is loaded and being edited._|
 |**Basic Course of Events**|_**1.** The user indicates that the software is to perform a search-and-replace in the document. **2.** The software responds by requesting the search term and the replacement text. **3.** The user inputs the search term and replacement text and indicates that all occurrences are to be replaced. **4.** The software replaces all occurrences of the search term with the replacement text._|
 |**Alternative Paths**|_**1.** In step 3, the user indicates that only the first occurrence is to be replaced. In this case, the software finds the first occurrence of the search term in the document being edited and replaces it with the replacement text. The postcondition state is identical, except only the first occurrence is replaced, and the replacement text is highlighted. **2.** In step 3, the user indicates that the software is only to search and not replace, and does not specify replacement text. In this case, the software highlights the first occurrence of the search term and the use case ends. **3.** The user may decide to abort the search-and-replace operation at any time during steps 1, 2 or 3. In this case, the software returns to the precondition state._|
-|**Postconditions**|_ All occurrences of the search term have been replaced with the replacement text._|
+|**Postconditions**|_All occurrences of the search term have been replaced with the replacement text._|
+
+* **Functional Requirements**  
+Functional requirements define the internal workings of the software: that is, the calculations, technical details, data manipulation and processing, and other specific functionality that shows how the use cases are to be satisfied. 
+The name, summary and rationale of each functional requirement are used in the same way as those of the use cases. The behavior that is to be implemented should be described in plain English in the “Requirements” section. Most requirements are only relevant to a small number of use cases—these should be listed by name and number in the “References” section. (Some requirements are not associated with use cases.)
+The core of the requirement is the description of the required behavior. It is very important to make this clear and readable. This behavior may come from organizational or business rules, or it may be discovered through elicitation sessions with users, stakeholders, and other experts within the organization. Many requirements will be uncovered during the use case development. When this happens, the requirements analyst should create a placeholder requirement with a name and summary, and research the details later, to be filled in when they are better known.
+
+|Functional Requirement Field Name|Explanation|
+|-------------------|-----------|
+|**Name**|_Name and number of the functional requirement_|
+|**Summary**|_Brief description of the requirement_|
+|**Rationale**|_Description of the reason that the requirement is needed_|
+|**Requirements**|_The behavior that is required of the software_|
+|**References**|_Use cases and other functional and nonfunctional requirements which are relevant to understanding this one._|
+
+This section will contain multiple functional requirements, enough to define the complete behavior of the software.  
+Example(a requirement that might be discovered during the development of the search-and-replace use case (above)):
+
+|Name|_FR-4: Case sensitivity in search-and-replace_|
+|-------------------|-----------|
+|**Summary**|_The search-and-replace feature must have case sensitivity in both the search and the replacement._|
+|**Rationale**|_A user will often search for a word that is part of a sentence, title, heading or other kind of text that is not all-lowercase. The search-and-replace function needs to be aware of that, and give the user the option to ignore it._|
+|**Requirements**|_When a user invokes the search-and-replace function, the software must give the option to do a case-sensitive search.By default, the search will match any text which has the same letters as the search term, even if the case is different. If the user indicates that the search is to be done with case-sensitivity turned on, then the software will only match text in the document where the case is identical to that of the search term. During a search and replace, when the software replaces original text in the document with the replacement text specified by the user, the software retains the case of the original text as follows: If the original text was all uppercase, then the replacement text must be inserted in all uppercase. If the original text was all lowercase, then the replacement text must be inserted in all lowercase. If the original text had the first character uppercase and the rest of the characters lowercase, then the replacement text must reflect this case as well. If the original text was sentence case (where the first letter of each word is uppercase), then the replacement text must be inserted in sentence case. In all other cases, the replacement text should be inserted using the case that was specified by the user._|
+|**References**|_UC-8: Search_|
