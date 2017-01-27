@@ -10,3 +10,6 @@
 |**Basic Course of Events**|_A numbered list of interactions between the user and one or more users_|
 |**Alternative Paths**|_Conditions under which the basic course of events could change_|
 |**Postconditions**|_The state of the software after the basic course of events is complete_|
+
+###User Story
+**As a** `role`, **I want** `goal/desire` **so that** `benefit`
