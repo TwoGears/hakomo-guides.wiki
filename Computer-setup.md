@@ -1,6 +1,6 @@
 ### General Setup
 
-- English, US, Eleven-2 pass: One_of_11
+- English, US,
 - Don't transfer
 - Don't Sign in
 - fill data, use password, don't leave blank
