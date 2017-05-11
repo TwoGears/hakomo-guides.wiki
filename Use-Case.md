@@ -1,4 +1,4 @@
-###Use Case
+**Use Case**
 
 |Use Case Field Name|Explanation|
 |-------------------|-----------|
@@ -11,5 +11,5 @@
 |**Alternative Paths**|_Conditions under which the basic course of events could change_|
 |**Postconditions**|_The state of the software after the basic course of events is complete_|
 
-###User Story
+**User Story**  
 **As a** `role`, **I want** `goal/desire` **so that** `benefit`
