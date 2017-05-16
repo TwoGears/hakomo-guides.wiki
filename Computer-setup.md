@@ -103,3 +103,4 @@ $ brew doctor
 ### Other
 - adobe suite
 - ms Office
+- account in typingclub.com
