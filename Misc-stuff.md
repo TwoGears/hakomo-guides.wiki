@@ -5,13 +5,13 @@
 Capture:
 
 ```
-heroku pgbackups:capture
-curl -o latest.dump `heroku pgbackups:url`
+heroku pg:backups:capture
+heroku pg:backups:download
 ```
 Import:
 
 ```
-pg_restore --verbose --clean --no-acl --no-owner -j 2 -h localhost -U pp -d eltrackero latest.dump
+pg_restore --verbose --clean --no-acl --no-owner -h localhost -U myuser -d mydb latest.dump
 ```
 
 ### DEPLOYMENT HEROKU
