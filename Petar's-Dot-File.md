@@ -52,20 +52,20 @@
     # =================
 
     # Aliases
-    ===================
+    # ===================
     alias showme="defaults write com.apple.finder AppleShowAllFiles TRUE && killall Finder"
     alias hideme="defaults write com.apple.finder AppleShowAllFiles FALSE && killall Finder"
     alias flushdns_mavericks="dscacheutil -flushcache;sudo killall -HUP mDNSResponder"
     alias flushdns="sudo discoveryutil mdnsflushcache;sudo discoveryutil udnsflushcaches;say flushed"
 
     # Add keys
-    ==================
+    # ==================
     ssh-add ~/.ssh/pete
     #ssh-add ~/.ssh/macrudy
     #ssh-add ~/.ssh/booziehkm.pub
 
     # PATHS
-    ==================
+    # ==================
     export PATH=/usr/local/git/bin:$PATH
     export PATH=/Applications/Postgres.app/Contents/Versions/10/bin:$PATH
     export PATH=/Users/pp/bin:/usr/local/bin:/usr/local/mysql/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/local/mysql/bin:$PATH
@@ -78,7 +78,7 @@
     export VIRTUALENV_PYTHON=/Library/Frameworks/Python.framework/Versions/2.7/bin/python2
 
     # Projects Related
-    ==================
+    # ==================
     export DEV=True
     export EDITOR=vim
 
@@ -90,7 +90,7 @@
 
 
     # PROJECT SETUPS
-    ==========================
+    # ==========================
 
     #HEXAKIT
     export HEXAKIT_SENDGRID_USER=app25182743@heroku.com
