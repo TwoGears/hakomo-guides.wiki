@@ -1,7 +1,4 @@
-Petar's Dot file: [.bash_profile](adfasd)
-
-***
-
+Petar's Dot file: [.bash_profile](https://github.com/TwoGears/hakomo-guides/wiki/Petar's-Dot-File)
 
 https://medium.com/@webprolific/getting-started-with-dotfiles-43c3602fd789 
 
