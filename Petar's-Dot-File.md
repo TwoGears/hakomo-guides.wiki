@@ -48,7 +48,7 @@
     eval "$(rbenv init -)"
 
     # =================
-    # Change Bellow
+    # Change Below
     # =================
 
     # Aliases
@@ -103,3 +103,6 @@
     export SENDGRID_API_KEY_HAKOMO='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'
     alias djhakomo="cd ~/www/hakomoDEV/ && source venv/bin/activate && cd hakomo && python manage.py runserver"
     alias ghakomo="cd ~/www/hakomoDEV/ && source venv/bin/activate && cd hakomo && gulp"
+    
+    # Automatically Appended Stuff that needs to be tided up
+    # ============================
