@@ -1,4 +1,4 @@
-txtblk='\e[0;30m' # Black - Regular
+    txtblk='\e[0;30m' # Black - Regular
     txtred='\e[0;31m' # Red
     txtgrn='\e[0;32m' # Green
     txtylw='\e[0;33m' # Yellow
@@ -103,5 +103,3 @@ txtblk='\e[0;30m' # Black - Regular
     export SENDGRID_API_KEY_HAKOMO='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'
     alias djhakomo="cd ~/www/hakomoDEV/ && source venv/bin/activate && cd hakomo && python manage.py runserver"
     alias ghakomo="cd ~/www/hakomoDEV/ && source venv/bin/activate && cd hakomo && gulp"
-
-
