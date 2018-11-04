@@ -36,7 +36,6 @@
 
     txtrst='\e[0m'    # Text Reset
 
-    export EDITOR=vim
     print_before_the_prompt () {
             printf "\n$txtred%s: $bldgrn%s $txtpur%s\n$txtrst" "$USER" "$PWD" "$(vcprompt)"
     }
@@ -81,6 +80,7 @@
     # Projects Related
     ==================
     export DEV=True
+    export EDITOR=vim
 
     ##### REACT NATIVE
     export ANDROID_HOME=$HOME/Library/Android/sdk
