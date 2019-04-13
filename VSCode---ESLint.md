@@ -1,13 +1,58 @@
 # Installation
 general guide: 
 
-# Step 1 Install the extensions:
+# Step 1: Install the extensions
 * https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
 * https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 * https://marketplace.visualstudio.com/items?itemName=flowtype.flow-for-vscode
 * https://marketplace.visualstudio.com/items?itemName=dzannotti.vscode-babel-coloring
 
-# Step 2 ESLint:
+# Step 2: ESLint
+`npm install babel-eslint --save-dev`
+
+.eslintrc should be with the following settings:
+
+```Javascript
+{
+    "parser": "babel-eslint",
+    "extends": "airbnb",
+    "plugins":[
+        "react",
+        "jsx-a11y",
+        "import"
+    ]
+}
+```
 
 
-# Step 3
+# Step 3: Prettier
+
+`npm install prettier-eslint --save-dev`
+
+`CMD + ,` to open Settings:
+
+```Javascript
+// Format a file on save. A formatter must be available, the file must not be auto-saved, and editor must not be shutting down.
+"editor.formatOnSave": true,
+// Enable/disable default JavaScript formatter (For Prettier)
+"javascript.format.enable": false,
+// Use 'prettier-eslint' instead of 'prettier'. Other settings will only be fallbacks in case they could not be inferred from eslint rules.
+"prettier.eslintIntegration": true
+```
+
+Step 4: Flow
+
+`npm install flow-bin@0.93.0 @babel/preset-flow --save-dev`
+
+open the file `.babel.config.js` add `@babel/preset-flow` like that:
+
+```Javascript
+module.exports = {
+  presets: ['module:metro-react-native-babel-preset', '@babel/preset-flow'],
+  retainLines: true,
+};
+```
+
+Note: `module:metro-react-native-babel-preset` is for react native
+
+
