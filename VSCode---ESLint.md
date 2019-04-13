@@ -29,22 +29,11 @@ general guide:
 
 `npm install prettier-eslint --save-dev`
 
-`CMD + ,` to open Settings:
-
-```Javascript
-// Format a file on save. A formatter must be available, the file must not be auto-saved, and editor must not be shutting down.
-"editor.formatOnSave": true,
-// Enable/disable default JavaScript formatter (For Prettier)
-"javascript.format.enable": false,
-// Use 'prettier-eslint' instead of 'prettier'. Other settings will only be fallbacks in case they could not be inferred from eslint rules.
-"prettier.eslintIntegration": true
-```
-
 # Step 4: Flow
 
 `npm install flow-bin@0.93.0 @babel/preset-flow --save-dev`
 
-open the file `.babel.config.js` add `@babel/preset-flow` like that:
+open the file `.babel.config.js` add `@babel/preset-flow` and below presets add `retainLines: true,` like that:
 
 ```Javascript
 module.exports = {
