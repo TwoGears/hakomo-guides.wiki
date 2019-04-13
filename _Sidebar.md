@@ -22,7 +22,7 @@
 
 **Front-end tooling**
 
-* [[NodeJS and NPM]]
+* [[NVM,-NPM,-NODE]]
 * [[Gulp]]
 * [[Browsersync]]
 
