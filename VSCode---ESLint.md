@@ -40,7 +40,7 @@ general guide:
 "prettier.eslintIntegration": true
 ```
 
-Step 4: Flow
+# Step 4: Flow
 
 `npm install flow-bin@0.93.0 @babel/preset-flow --save-dev`
 
@@ -55,4 +55,21 @@ module.exports = {
 
 Note: `module:metro-react-native-babel-preset` is for react native
 
+# Step 5: VSCode Settings
 
+`CMD+,` then `Workspace Settings` then `{}` sign to open the json and paste:
+
+```Javascript
+{
+    // Format a file on save. A formatter must be available, the file must not be auto-saved, and editor must not be shutting down.
+    "editor.formatOnSave": true,
+    // Support using flow through your node_modules folder, WARNING: Checking this box is a security risk. When you open a project we will immediately run code contained within it.
+    "flow.useNPMPackagedFlow": true,
+    // Enable/disable JavaScript validation. (For Flow)
+    "javascript.validate.enable": false,
+    // Enable/disable default JavaScript formatter (For Prettier)
+    "javascript.format.enable": false,
+    // Use 'prettier-eslint' instead of 'prettier'. Other settings will only be fallbacks in case they could not be inferred from eslint rules.
+    "prettier.eslintIntegration": true
+}
+```
