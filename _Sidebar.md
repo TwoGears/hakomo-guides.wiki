@@ -74,13 +74,9 @@
 * [[Certificates and Provisioning Profiles]]
 * [[TestFlight]]
 
-**Sublime Text**
-* [[Settings]]
-* [[Go To]]
-* [[Package Control]]
-* [[Plugins]]
-* [[Shortcuts]]
-* [[Other ST Resources]]
+**Editors**
+* [[Sublime Text]]
+* [[Visual Studio Code]]
 
 **Testing**
 
