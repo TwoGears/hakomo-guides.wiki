@@ -1,5 +1,5 @@
 # Installation
-general guide: 
+Original guide, that is unfortunately outdated: https://medium.com/@sgroff04/configure-eslint-prettier-and-flow-in-vs-code-for-react-development-c9d95db07213 
 
 # Step 1: Install the extensions
 * https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
