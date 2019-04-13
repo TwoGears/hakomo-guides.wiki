@@ -1,0 +1,6 @@
+* [[Settings]]
+* [[Go To]]
+* [[Package Control]]
+* [[Plugins]]
+* [[Shortcuts]]
+* [[Other ST Resources]]
