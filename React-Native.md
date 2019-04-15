@@ -22,5 +22,5 @@ https://itunes.apple.com/us/app/xcode/id497799835?mt=12
 ## Step 5: Visual Studio Code
 set up your vscode for development: [[VSCode + ESLint]]
 
-You may want
+## Step 6: Code!
 You are now ready to start working: https://facebook.github.io/react-native/docs/getting-started
