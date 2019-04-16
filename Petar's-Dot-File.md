@@ -60,9 +60,7 @@
 
     # Add keys
     # ==================
-    ssh-add ~/.ssh/pete
-    #ssh-add ~/.ssh/macrudy
-    #ssh-add ~/.ssh/booziehkm.pub
+    #ssh-add ~/.ssh/id_rsa
 
     # PATHS
     # ==================
@@ -70,12 +68,6 @@
     export PATH=/Applications/Postgres.app/Contents/Versions/10/bin:$PATH
     export PATH=/Users/pp/bin:/usr/local/bin:/usr/local/mysql/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/local/mysql/bin:$PATH
     export PATH=~/bin:/usr/local/bin:/usr/local/mysql/bin:$PATH
-
-    # Setting PATH for Python 2.7
-    # The original version is saved in .bash_profile.pysave
-    export PATH="/Library/Frameworks/Python.framework/Versions/2.7/bin:${PATH}"
-    export PATH="/Library/Frameworks/Python.framework/Versions/2.7/bin:${PATH}"
-    export VIRTUALENV_PYTHON=/Library/Frameworks/Python.framework/Versions/2.7/bin/python2
 
     # Projects Related
     # ==================
