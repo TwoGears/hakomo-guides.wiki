@@ -23,7 +23,7 @@
 
 **Front-end tooling**
 
-* [[NVM,-NPM,-NODE]]
+* [[NVM-NPM-NODE]]
 * [[Gulp]]
 * [[Browsersync]]
 
