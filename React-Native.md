@@ -26,7 +26,7 @@ https://itunes.apple.com/us/app/xcode/id497799835?mt=12
 ## Step 6: Visual Studio Code
 set up your vscode for development: [[VSCode + ESLint]]
 
-## Step 6: React native Resources
+# React native Resources
 Documentation: https://facebook.github.io/react-native/docs/getting-started
 React Navigation: https://reactnavigation.org/
 Native Base: https://nativebase.io/
