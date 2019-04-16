@@ -19,8 +19,14 @@ This is the toolkit for react native. Install globally:
 ## Step 4: XCODE
 https://itunes.apple.com/us/app/xcode/id497799835?mt=12
 
-## Step 5: Visual Studio Code
+## Step 5: Download the project that contains all setups
+...
+
+
+## Step 6: Visual Studio Code
 set up your vscode for development: [[VSCode + ESLint]]
 
-## Step 6: Code!
-You are now ready to start working: https://facebook.github.io/react-native/docs/getting-started
+## Step 6: React native Resources
+Documentation: https://facebook.github.io/react-native/docs/getting-started
+React Navigation: https://reactnavigation.org/
+Native Base: https://nativebase.io/
