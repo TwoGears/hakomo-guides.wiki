@@ -1,4 +1,4 @@
-#Installation
+# Installation
 Do not do the steps here, but read it to understand: https://www.christianengvall.se/install-react-native/
 
 ## Step 1: Node
