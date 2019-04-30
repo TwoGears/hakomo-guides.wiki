@@ -9,7 +9,7 @@ Do not use installation file. Install from the following link:
 
 More information here: https://github.com/creationix/nvm
 
-Check if nvm is installed with `command -v nvm` as other things like `which` won't work.
+Check if nvm is installed by opening a new window (or sourcing .bash_profile) and then using `command -v nvm` as other things like `which` won't work. 
 
 # Node
 Check the latest node here: https://nodejs.org/en/ and install the latest stable like so:
