@@ -22,6 +22,8 @@ https://itunes.apple.com/us/app/xcode/id497799835?mt=12
 ## Step 5: Download the project that contains all setups
 ...
 
+Don't forget to `npm i` in the folder
+
 
 ## Step 6: Visual Studio Code
 set up your vscode for development: [[VSCode + ESLint]]
