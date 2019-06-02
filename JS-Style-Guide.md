@@ -1,5 +1,5 @@
-##Table Of Contents
-1. [Variables](#variables)
+### Table Of Contents
+1. [Variables](###variables)
 2. [Conditional Expressions](#conditionals)
 3. [Arrays](#arrays)
 4. [Strings](#strings)
@@ -14,7 +14,7 @@
 
 
 
-###Variables
+### Variables
 - Always use `var` to declare variables. Not doing so will result in global variables polluting the global namespace.
 
 	```javascript
