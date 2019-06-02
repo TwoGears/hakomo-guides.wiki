@@ -13,6 +13,69 @@
 12. [Comments](#comments)
 
 
+### Arrays
+- Use the literal syntax for array creation
+	```javascript
+	// bad
+	var numbers = new Array();
+
+	// good
+	var numbers = [];
+	```
+
+- When you need to copy an array use `.slice()`
+	```javascript
+	var len = items.length,
+	    itemsCopy = [],
+	    i;
+
+	// bad
+	for (i = 0; i < len; i++) {
+	  itemsCopy[i] = items[i];
+	}
+
+	// good
+	itemsCopy = items.slice();
+	```
+
+[Back to top](#table-of-contents)
+
+
+### Objects
+- Use the literal syntax for object creation
+	```javascript
+	// bad
+	var item = new Object();
+
+	// good
+	var item = {};
+	```
+- Don't use [reserved words](http://es5.github.io/#x7.6.1) as keys
+
+- Objects: Iterate
+	```javascript
+	// bad
+	Object.keys(nameObj).forEach(function(key) {
+		console.log(key + ': ' + nameObj[key]);
+	});
+	// good
+	Object.keys(nameObj).forEach(function(key) {
+		console.log(key + ': ' + nameObj[key]);
+	});
+	```
+
+- Keys: Filter
+	```javascript
+	// bad
+	
+	// good
+	const filteredArray = Object.keys(nameObj).filter(function(key) {
+		return nameObj[key] <= 1;
+	});
+	```
+
+
+[Back to top](#table-of-contents)
 
 ### Variables
 - Always use `var` to declare variables. Not doing so will result in global variables polluting the global namespace.
@@ -124,33 +187,6 @@
 
 [Back to top](#table-of-contents)
 
-### Arrays
-- Use the literal syntax for array creation
-	```javascript
-	// bad
-	var numbers = new Array();
-
-	// good
-	var numbers = [];
-	```
-
-- When you need to copy an array use `.slice()`
-	```javascript
-	var len = items.length,
-	    itemsCopy = [],
-	    i;
-
-	// bad
-	for (i = 0; i < len; i++) {
-	  itemsCopy[i] = items[i];
-	}
-
-	// good
-	itemsCopy = items.slice();
-	```
-
-[Back to top](#table-of-contents)
-
 ### Strings
 - Use single quotes `''` for strings
 	```javascript
@@ -248,19 +284,6 @@
 	  // ...stuff...
 	}
 	```
-
-[Back to top](#table-of-contents)
-
-### Objects
-- Use the literal syntax for object creation
-	```javascript
-	// bad
-	var item = new Object();
-
-	// good
-	var item = {};
-	```
-- Don't use [reserved words](http://es5.github.io/#x7.6.1) as keys
 
 [Back to top](#table-of-contents)
 
