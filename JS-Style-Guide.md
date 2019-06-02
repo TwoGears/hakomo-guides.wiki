@@ -1,16 +1,16 @@
 ### Table Of Contents
+1. [Arrays](#arrays)
+1. [Objects](#objects)
 1. [Variables](#variables)
-2. [Conditional Expressions](#conditionals)
-3. [Arrays](#arrays)
-4. [Strings](#strings)
-5. [Blocks](#blocks)
-6. [Functions](#functions)
-7. [Objects](#objects)
-8. [Properties](#properties)
-9. [Whitespace](#whitespace)
-10. [Commas](#commas)
-11. [Naming Conventions](#naming-conventions)
-12. [Comments](#comments)
+1. [Conditional Expressions](#conditionals)
+1. [Strings](#strings)
+1. [Blocks](#blocks)
+1. [Functions](#functions)
+1. [Properties](#properties)
+1. [Whitespace](#whitespace)
+1. [Commas](#commas)
+1. [Naming Conventions](#naming-conventions)
+1. [Comments](#comments)
 
 
 ### Arrays
