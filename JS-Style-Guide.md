@@ -69,9 +69,9 @@
 	// bad
 	
 	// good
-	const filteredArray = Object.keys(nameObj).filter(function(key) {
-		return nameObj[key] <= 1;
-	});
+	const filteredArray = Object.keys(nameObj).filter(key => (
+		someArray.indexOf(key) // Your condition
+	));
 	```
 
 
