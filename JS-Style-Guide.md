@@ -62,9 +62,7 @@
 - Objects: Iterate
 	```javascript
 	// bad
-	Object.keys(obj).forEach(function(key) {
-		console.log(key + ': ' + obj[key]);
-	});
+	
 	// good
 	Object.keys(obj).forEach(function(key) {
 		console.log(key + ': ' + obj[key]);
