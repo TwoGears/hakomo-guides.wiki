@@ -22,6 +22,18 @@
 	// good
 	var numbers = [];
 	```
+- Copy Array
+	```javascript
+	// wrong
+	const newArray = arr;
+	// Both variables point to 1 single array in memory.
+
+	// good
+	const newArray = [...arr];
+
+	// old good
+	const newArray = arr.slice();
+	```
 - Merge Arrays
 	```javascript
 	// bad
