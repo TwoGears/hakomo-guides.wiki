@@ -1,5 +1,5 @@
 ### Table Of Contents
-1. [Variables](###variables)
+1. [Variables](#variables)
 2. [Conditional Expressions](#conditionals)
 3. [Arrays](#arrays)
 4. [Strings](#strings)
