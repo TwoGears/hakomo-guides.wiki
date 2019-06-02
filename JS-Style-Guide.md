@@ -45,9 +45,9 @@
 
 	// good another way
 	var a = ["a", "b", "c"];
-	a.forEach(function(entry) {
+	a.forEach(entry => (
 		console.log(entry);
-	});
+	));
 	```
 
 - When you need to copy an array use `.slice()`
