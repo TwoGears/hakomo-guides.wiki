@@ -42,6 +42,12 @@
 	for (let index = 0; index < a.length; ++index) { // keep index local to the forloop please
 		console.log(index, a[index]);
 	}
+
+	// good another way
+	var a = ["a", "b", "c"];
+	a.forEach(function(entry) {
+		console.log(entry);
+	});
 	```
 
 - When you need to copy an array use `.slice()`
