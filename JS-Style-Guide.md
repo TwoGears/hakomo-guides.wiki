@@ -53,7 +53,7 @@
 - Don't use [reserved words](http://es5.github.io/#x7.6.1) as keys
 - Check if Object has Key
 	```javascript
-	// bad
+	// bad (explanation: https://eslint.org/docs/rules/no-prototype-builtins)
 	obj.hasOwnProperty('key')
 
 	// good
@@ -62,12 +62,12 @@
 - Objects: Iterate
 	```javascript
 	// bad
-	Object.keys(nameObj).forEach(function(key) {
-		console.log(key + ': ' + nameObj[key]);
+	Object.keys(obj).forEach(function(key) {
+		console.log(key + ': ' + obj[key]);
 	});
 	// good
-	Object.keys(nameObj).forEach(function(key) {
-		console.log(key + ': ' + nameObj[key]);
+	Object.keys(obj).forEach(function(key) {
+		console.log(key + ': ' + obj[key]);
 	});
 	```
 
@@ -76,7 +76,7 @@
 	// bad
 	
 	// good
-	const filteredArray = Object.keys(nameObj).filter(key => (
+	const filteredArray = Object.keys(obj).filter(key => (
 		someArray.indexOf(key) // Your condition
 	));
 	```
