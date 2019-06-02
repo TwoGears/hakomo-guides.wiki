@@ -52,9 +52,13 @@
 	```
 - Don't use [reserved words](http://es5.github.io/#x7.6.1) as keys
 - Check if Object has Key
-```javascript
-Object.prototype.hasOwnProperty.call(obj,'key'))
-```
+	```javascript
+	// bad
+	obj.hasOwnProperty('key')
+
+	// good
+	Object.prototype.hasOwnProperty.call(obj,'key'))
+	```
 - Objects: Iterate
 	```javascript
 	// bad
