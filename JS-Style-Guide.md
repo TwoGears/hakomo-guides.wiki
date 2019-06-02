@@ -22,6 +22,17 @@
 	// good
 	var numbers = [];
 	```
+- Merge Arrays
+	```javascript
+	// bad
+	
+
+	// good
+	var array3 = array1.concat(array2);
+
+	// good es6
+	const array3 = [...array1, ...array2];
+	```
 - Iterate over arrays
 	```javascript
 	// bad
