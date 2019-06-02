@@ -81,7 +81,7 @@
 
 [Back to top](#table-of-contents)
 
-###Conditionals
+### Conditionals
 - Use `===` and `!==` over `==` and `!=`.
 - Conditional expressions are evaluated using coercion and always follow these rules:
 	- **Objects** evaluate to **true**
@@ -124,7 +124,7 @@
 
 [Back to top](#table-of-contents)
 
-###Arrays
+### Arrays
 - Use the literal syntax for array creation
 	```javascript
 	// bad
@@ -151,7 +151,7 @@
 
 [Back to top](#table-of-contents)
 
-###Strings
+### Strings
 - Use single quotes `''` for strings
 	```javascript
 	// bad
@@ -185,7 +185,7 @@
 
 [Back to top](#table-of-contents)
 
-###Blocks
+### Blocks
 - Use braces with all multi-line blocks
 	```javascript
 	// bad
@@ -211,7 +211,7 @@
 
 [Back to top](#table-of-contents)
 
-###Functions
+### Functions
 - Function expressions
 	```javascript
 	// anonymous function expression
@@ -251,7 +251,7 @@
 
 [Back to top](#table-of-contents)
 
-###Objects
+### Objects
 - Use the literal syntax for object creation
 	```javascript
 	// bad
@@ -293,7 +293,7 @@
 
 [Back to top](#table-of-contents)
 
-###Whitespace
+### Whitespace
 - Use soft tabs set to 4 spaces
 	```javascript
 	// bad
@@ -359,7 +359,7 @@
 
 [Back to top](#table-of-contents)
 
-###Commas
+### Commas
 - Leading commas. **Nope**
 	```javascript
 	// bad
@@ -379,7 +379,7 @@
 
 [Back to top](#table-of-contents)
 
-###Naming Conventions
+### Naming Conventions
 - Avoid single letter names. Be descriptive with your naming.
 	```javascript
 	// bad
@@ -438,7 +438,7 @@
 
 [Back to top](#table-of-contents)
 
-###Comments
+### Comments
 - Use `/** ... */` for multiline comments. Include a description, specify types and values for all parameters and return values.
 	```javascript
 	/**
