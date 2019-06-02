@@ -22,6 +22,28 @@
 	// good
 	var numbers = [];
 	```
+- Iterate over arrays
+	```javascript
+	// bad: loops through the enumerable properties of an object, not the indexes of an array, The order is not guaranteed
+	// bad: loops through the whole prototype chain
+	// Explained: https://stackoverflow.com/questions/9329446/for-each-over-an-array-in-javascript/9329476#9329476
+	let a = ["a", "b", "c"];
+	for (key in a) {
+	  console.log(a[key]);
+	}
+
+	// good
+	const arrwobj = [{a:1}, {b:2}];
+	for (const val of arrwobj) { 
+		console.log(val);
+	}
+
+	// good old way
+	let a = ["a", "b", "c"];
+	for (let index = 0; index < a.length; ++index) { // keep index local to the forloop please
+		console.log(index, a[index]);
+	}
+	```
 
 - When you need to copy an array use `.slice()`
 	```javascript
