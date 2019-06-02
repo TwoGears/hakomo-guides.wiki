@@ -24,13 +24,12 @@
 	```
 - Iterate over arrays
 	```javascript
-	// bad: loops through the enumerable properties of an object, not the indexes of an array, The order is not guaranteed
-	// bad: loops through the whole prototype chain
-	// Explained: https://stackoverflow.com/questions/9329446/for-each-over-an-array-in-javascript/9329476#9329476
+	// bad
 	let a = ["a", "b", "c"];
 	for (key in a) {
 	  console.log(a[key]);
 	}
+	// Explained: https://stackoverflow.com/questions/9329446/for-each-over-an-array-in-javascript/9329476#9329476
 
 	// good
 	const arrwobj = [{a:1}, {b:2}];
