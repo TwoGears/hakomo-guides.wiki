@@ -20,6 +20,7 @@
 * [[Angular]]
 * [[React Native]]
 * [[ReactJs]]
+* [[React Guide]]
 
 **Front-end tooling**
 
