@@ -113,10 +113,22 @@
 	```javascript
 	// bad
 	
-	// good
-	Object.keys(obj).forEach(function(key) {
+	// good simplest
+	Object.keys(obj).forEach(key => {
 		console.log(key + ': ' + obj[key]);
 	});
+
+	// good relatively fast, but more writing
+	for (const key in obj) {
+		console.log(key + ': ' + obj[key]);
+
+		//optional check for properties from prototype chain
+		if (obj.hasOwnProperty(key)) {
+			//no a property from prototype chain     
+		}else{
+			//property from protytpe chain
+		}
+	};
 	```
 
 - Keys: Filter
