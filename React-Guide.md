@@ -1,3 +1,5 @@
+## Tools:
+* https://github.com/infinitered/reactotron
 
 ## Do not:
 * Use magic strings and magic numbers, instead use constants
