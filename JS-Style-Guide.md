@@ -107,7 +107,7 @@
 	obj.hasOwnProperty('key')
 
 	// good
-	Object.prototype.hasOwnProperty.call(obj,'key'))
+	Object.prototype.hasOwnProperty.call(obj,'key')
 	```
 - Objects: Iterate
 	```javascript
