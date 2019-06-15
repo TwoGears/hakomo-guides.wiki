@@ -5,7 +5,9 @@ Do not do the steps here, but read it to understand: https://www.christianengval
 Instead of installing Node from Brew, install it by following this guide [[NVM-NPM-NODE]]
 
 ## Step 2: Watchman
-We will need brew. Type `brew` to check if you have it. If you don't - install it /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+We will need brew. Type `brew` to check if you have it. If you don't - install it 
+
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 `brew update` to update it
 
