@@ -72,7 +72,6 @@
 		console.log(entry);
 	));
 	```
-
 - When you need to copy an array use `.slice()`
 	```javascript
 	var len = items.length,
@@ -86,6 +85,21 @@
 
 	// good
 	itemsCopy = items.slice();
+	```
+
+- Sort array by object property
+	```javascript
+    function compare( a, b ) {
+      if ( a.last_nom < b.last_nom ){
+        return -1;
+      }
+      if ( a.last_nom > b.last_nom ){
+        return 1;
+      }
+      return 0;
+    }
+
+    objs.sort( compare );
 	```
 
 [Back to top](#table-of-contents)
