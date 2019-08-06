@@ -115,6 +115,10 @@
 	var item = {};
 	```
 - Don't use [reserved words](http://es5.github.io/#x7.6.1) as keys
+- Check if value is Object
+	```javascript
+        Object.prototype.toString.call(possibleObject) === '[object Object]';
+	```
 - Check if Object has Key
 	```javascript
 	// bad (explanation: https://eslint.org/docs/rules/no-prototype-builtins)
