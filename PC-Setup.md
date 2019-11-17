@@ -11,7 +11,7 @@
 * [Chrome](https://www.google.com/intl/en_us/chrome/)
 * [KeyTweak](https://keytweak.en.softonic.com/)
 * [Postgres + PgAdmin](https://www.postgresql.org/download/windows/) (You only need Postgres and PgAdmin, CLT, Remove: StackBuilder
-* Docker
+* [Docker](https://www.docker.com/products/docker-desktop)
 * Adobe Photoshop
 * Adobe Illustrator
 * Adobe XD
