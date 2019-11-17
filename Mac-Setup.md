@@ -17,6 +17,7 @@
 * Adobe Photoshop - ask Tedi
 * Adobe Illustrator - ask Tedi
 * Adobe XD - ask Tedi
+* MS Office - ask Tedi
 * Sketch - ask Tedi
 
 # Terminal Setup
@@ -51,7 +52,7 @@ ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" lo
 
 
 
-### Command Line Tools
+# Command Line Tools
 ```$ gcc```  
 then click install or get XCODE
 
