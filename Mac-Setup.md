@@ -3,6 +3,7 @@
 * [Visual Studio Code](https://visualstudio.microsoft.com/downloads/)
 * [SublimeText](https://www.sublimetext.com/3) [optional]
 * [SourceTree](https://www.sourcetreeapp.com/)
+* [Toggl](https://toggl.com/toggl-desktop/)
 * [Skype](https://www.skype.com/en/get-skype/download-skype-for-desktop/)
 * [Viber](https://www.viber.com/download/)
 * [Slack](https://slack.com/intl/en-bg/downloads/)
