@@ -1,4 +1,4 @@
-### Install the following programs:
+# Install the following programs:
 * [Visual Studio](https://visualstudio.microsoft.com/downloads/)
 * [Visual Studio Code](https://visualstudio.microsoft.com/downloads/)
 * [SublimeText](https://www.sublimetext.com/3) [optional]
@@ -19,7 +19,7 @@
 * Adobe XD - ask Tedi
 * Sketch - ask Tedi
 
-### Terminal Setup
+# Terminal Setup
 - **launch terminal**
 - **Install vcprompt**
     - `$ mkdir bin`  
@@ -49,3 +49,22 @@
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
 
+
+
+### Command Line Tools
+```$ gcc```  
+then click install or get XCODE
+
+# Homebrew
+```
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+$ brew doctor
+```
+
+# Other
+- account in typingclub.com
+
+# PIP and Python (not needed anymore)
+- download https://bootstrap.pypa.io/get-pip.py to the desktop  
+- ```$ sudo python ~/Desktop/get-pip.py```  
+- ```$ sudo pip install flake8 virtualenv```  
