@@ -28,6 +28,8 @@
     - `$ chmod 755 ~/bin/vcprompt`  
 - **copy `.bash_profile`**
     - `$ curl -sL https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/examples/.bash_profile > ~/.bash_profile`
+        - or if you want to use the extended one with Ionic & Django:
+    - `$ curl -sL https://raw.githubusercontent.com/TwoGears/hakomo-guides/master/examples/.bash_profile-lyubo > ~/.bash_profile`
 
 - **make a `.profile` file**
     - `& touch .profile`
