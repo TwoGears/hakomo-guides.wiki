@@ -12,7 +12,8 @@
 * [KeyTweak](https://keytweak.en.softonic.com/)
 * [Postgres + PgAdmin](https://www.postgresql.org/download/windows/) (You only need Postgres and PgAdmin, CLT, Remove: StackBuilder
 * [Docker](https://www.docker.com/products/docker-desktop)
-* Adobe Photoshop
-* Adobe Illustrator
-* Adobe XD
 * [Zeplin](https://zeplin.io/)
+* [Adobe Acrobat](https://get.adobe.com/uk/reader/)
+* Adobe Photoshop - ask tedi
+* Adobe Illustrator - ask tedi
+* Adobe XD - ask tedi
