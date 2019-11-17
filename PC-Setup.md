@@ -15,4 +15,4 @@
 * Adobe Photoshop
 * Adobe Illustrator
 * Adobe XD
-* Zeplin
+* [Zeplin](https://zeplin.io/)
