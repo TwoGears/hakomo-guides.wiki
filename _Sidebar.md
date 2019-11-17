@@ -6,12 +6,28 @@
 * [[Misc stuff]]
 * [VIM Cheatsheet](https://docs.google.com/spreadsheets/u/1/d/1zkyCP2gZgIfjluAQgXHt_5NgSpf7t-8QXdIfhOi2qao/edit?hl=en_GB#gid=0)
 
-**CSS/Pre-processors**
+** Computer Setup **
+* [[General Computer Setup]]
+* [[PC Setup]]
+* [[Mac Setup]]
 
+**Command Line**
+* [[Bash]]
+* [[dotfiles]]
+* [[SSH Keys]]
+
+
+**Editors**
+* [[Sublime Text]]
+* [[Visual Studio Code]]
+
+
+**CSS/Pre-processors**
 * [[CSS Style guide]]
 * [[LESS]]
 * [[SASS]]
 * [[Other CSS/LESS/SASS Resources]]
+
 
 **Javascript**
 
@@ -23,26 +39,9 @@
 * [[React Guide]]
 
 **Front-end tooling**
-
 * [[NVM-NPM-NODE]]
 * [[Gulp]]
 * [[Browsersync]]
-
-**Mobile applications with Ionic Framework**
-
-* [[Ionic cheatsheet]]
-* [Ionic seed](https://github.com/TwoGears/ionic-seed)
-
-**Python**
-
-* [Python Style Guide (pep 0008)](https://www.python.org/dev/peps/pep-0008/)
-* [[Useful Python Libraries]]
-
-**Django**
-
-* [Django Style Guide](https://docs.djangoproject.com/en/1.8/internals/contributing/writing-code/coding-style/)
-* [[Setting up a Django project]]
-* [[Useful Django Libraries]]
 
 
 **Windows**
@@ -51,18 +50,11 @@
 * [[Source tree]]
 
 **GIT**
-
 * [[Workflow]]
 * [[Commands]]
 
-**Command Line**
-
-* [[Bash]]
-* [[dotfiles]]
-* [[SSH Keys]]
 
 **Hosting/deployment**
-
 * [[Heroku]]
 * [[AWS]]
 * [[GoDaddy]]
@@ -75,9 +67,24 @@
 * [[Certificates and Provisioning Profiles]]
 * [[TestFlight]]
 
-**Editors**
-* [[Sublime Text]]
-* [[Visual Studio Code]]
+
+**Python**
+
+* [Python Style Guide (pep 0008)](https://www.python.org/dev/peps/pep-0008/)
+* [[Useful Python Libraries]]
+
+**Django**
+
+* [Django Style Guide](https://docs.djangoproject.com/en/1.8/internals/contributing/writing-code/coding-style/)
+* [[Setting up a Django project]]
+* [[Useful Django Libraries]]
+
+**Mobile applications with Ionic Framework**
+
+* [[Ionic cheatsheet]]
+* [Ionic seed](https://github.com/TwoGears/ionic-seed)
+
+
 
 **Testing**
 
