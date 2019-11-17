@@ -80,19 +80,11 @@
     export PATH=$PATH:$ANDROID_HOME/tools/bin
     export PATH=$PATH:$ANDROID_HOME/platform-tools
 
-
     # PROJECT SETUPS
     # ==========================
 
-    #HEXAKIT
-    export HEXAKIT_SENDGRID_USER=app25182743@heroku.com
-    export HEXAKIT_SENDGRID_PASSWORD=pvy9nlp45737
-    export HEXAKIT_ADMIN_EMAILS='p@hakomo.com'
-    alias djcr="cd ~/www/crmDEV/ && source venv/bin/activate && cd crm && python manage.py runserver"
-    alias gcr="cd ~/www/crmDEV/ && source venv/bin/activate && cd crm && gulp"
-
     #HAKOMO
-    export SENDGRID_API_KEY_HAKOMO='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'
+    export SENDGRID_API_KEY_HAKOMO='XXX'
     alias djhakomo="cd ~/www/hakomoDEV/ && source venv/bin/activate && cd hakomo && python manage.py runserver"
     alias ghakomo="cd ~/www/hakomoDEV/ && source venv/bin/activate && cd hakomo && gulp"
     
