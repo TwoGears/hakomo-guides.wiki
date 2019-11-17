@@ -6,7 +6,6 @@
 * [VIM Cheatsheet](https://docs.google.com/spreadsheets/u/1/d/1zkyCP2gZgIfjluAQgXHt_5NgSpf7t-8QXdIfhOi2qao/edit?hl=en_GB#gid=0)
 
 **Computer Setup**
-* [[General Computer Setup]]
 * [[PC Setup]]
 * [[Mac Setup]]
 
