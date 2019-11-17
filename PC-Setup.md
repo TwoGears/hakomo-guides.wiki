@@ -6,6 +6,7 @@
 * [SublimeText](https://www.sublimetext.com/3) [optional]
 * [SourceTree](https://www.sourcetreeapp.com/)
 * [Toggl](https://toggl.com/toggl-desktop/)
+* [Google Drive Filestream](https://support.google.com/a/answer/7491144?utm_medium=et&utm_source=aboutdrive&utm_content=getstarted&utm_campaign=en_us)
 * [Skype](https://www.skype.com/en/get-skype/download-skype-for-desktop/)
 * [Viber](https://www.viber.com/download/)
 * [Slack](https://slack.com/intl/en-bg/downloads/)
