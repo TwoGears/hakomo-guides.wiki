@@ -1,10 +1,11 @@
-### General Setup
-
-- English, US,
-- Don't transfer
-- Don't Sign in
-- fill data, use password, don't leave blank
-- languages: System Preferences->Keyboard->Input Sources->(+)-> Bulgarian phonetic
+### Install The Following:
+**FOR MAC: download, open DMG, drag icon to applications, dbl click applications, drag application in dock. Eject disk, delete dmg.**
+- chrome, download English!!
+- skype 
+- viber
+- toggl
+- google drive
+- sequelpro
 
 ### Terminal Setup
 - **launch terminal**
@@ -35,17 +36,7 @@
 
 ALT+TAB to Finder, press CMD+N, drag the www to the sidebar, for easy access
 ALT+TAB to Finder, press CMD+, choose www instead of "All My Files", so "www" loads instead of "All my files"
-### Programs:
 
-General instructions: download, open DMG, drag icon to applications, dbl click applications, drag application in dock. Eject disk, delete dmg.
-- chrome, download english English!!
-- skype: 
-- viber
-- firefox
-- toggl
-- google drive
-- utorrent
-- sequelpro
 
 ### SourceTree
 
