@@ -10,7 +10,7 @@
 * [Slack](https://slack.com/intl/en-bg/downloads/)
 * [Chrome](https://www.google.com/intl/en_us/chrome/)
 * [PostgresApp](https://postgresapp.com/downloads.html)
-* [PgAdmin](https://www.pgadmin.org/download/pgadmin-4-macos/)]
+* [PgAdmin](https://www.pgadmin.org/download/pgadmin-4-macos/)
 * [Docker](https://www.docker.com/products/docker-desktop)
 * [Zeplin](https://zeplin.io/)
 * [Adobe Acrobat](https://get.adobe.com/uk/reader/)
