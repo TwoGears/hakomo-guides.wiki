@@ -16,6 +16,7 @@
 * [Docker](https://www.docker.com/products/docker-desktop)
 * [Zeplin](https://zeplin.io/)
 * [Adobe Acrobat](https://get.adobe.com/uk/reader/)
-* Adobe Photoshop - ask tedi
-* Adobe Illustrator - ask tedi
-* Adobe XD - ask tedi
+* Adobe Photoshop - ask Tedi
+* Adobe Illustrator - ask Tedi
+* Adobe XD - ask Tedi
+* MS Office - ask Tedi
