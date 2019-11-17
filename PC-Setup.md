@@ -5,6 +5,7 @@
 * [SQL Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver15)
 * [SublimeText](https://www.sublimetext.com/3) [optional]
 * [SourceTree](https://www.sourcetreeapp.com/)
+* [Toggl](https://toggl.com/toggl-desktop/)
 * [Skype](https://www.skype.com/en/get-skype/download-skype-for-desktop/)
 * [Viber](https://www.viber.com/download/)
 * [Slack](https://slack.com/intl/en-bg/downloads/)
