@@ -4,9 +4,9 @@
 
 ### Concurrent Mode
 * suspense
-** Better loading management
-** Easier to handle promises
-** Sample code: 
+* Better loading management
+* Easier to handle promises
+* Sample code: 
 
 ```
 <Suspense fallback=<Loader/>>
