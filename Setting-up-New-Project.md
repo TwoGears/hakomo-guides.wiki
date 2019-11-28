@@ -55,8 +55,8 @@ Analysis paralysis (or paralysis by analysis) describes an individual or group p
 * example: button with props. 1kb and then grows to 33kb over time. 
 * Solution: extend components. mini styling for components.
 1. Styling - CSS in JS: topic
-* Styletron - component-oriented styling (styletron-react);
-* react-jss
+* [StyleTron](https://www.styletron.org/) - component-oriented styling (styletron-react);
+* [react-jss](https://cssinjs.org/react-jss?v=v10.0.0)
 1. Use one-of-ten scale for how important is something. Package, or strategy...
 1. Imports ordering
 * react;
@@ -65,7 +65,7 @@ Analysis paralysis (or paralysis by analysis) describes an individual or group p
 * components;
 * services;
 * constants;
-1. Functions order: Linter
+1. Functions order: [Linter](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/sort-comp.md)
 * lifecycles;
 * logic;
 * events;
