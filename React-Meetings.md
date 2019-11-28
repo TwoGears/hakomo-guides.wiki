@@ -1,10 +1,8 @@
-## Completed Topics
+## Topics
 * [[Concurrent Mode]]
 * [[Setting up New Project]]
-* [[Third Meeting]]
-
-## Ideas For Topic
-* ** New Project Structure** "Ot kude se pravqt zaqvki: v action creater, dali v component..."
+* [[Redux and alternatives]] - Ivan (vs context)
+* Styling - Mishe
 * GraphQL
 * Relay
 * Axios Vs Fetch
