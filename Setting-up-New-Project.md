@@ -18,18 +18,15 @@ Dan Abramov
 * Structure should be simple enough for new team members to quickly get onboard and dive into the project;
    
 ## Types of grouping
-### Grouping by File Concept:
-Perfect for small projects
-
-
+### Grouping by File Concept (Perfect for small projects):
+![Concpet](https://i.imgur.com/485L5nd.png)
 
 ### Grouping by Features
-
-
-
+![Features](https://i.imgur.com/4XAohKs.png)
 
 ### Grouping by Views/Routes
 Once your project begins to grow, you might want to introduce new concepts to it. It could be natural to introduce a concept, such as "feature", between the views and the components.
+![View/Routes](https://i.imgur.com/iy5NBqB.png)
 
 
 ### What to have in mind when create our project structure:
@@ -52,6 +49,7 @@ Analysis paralysis (or paralysis by analysis) describes an individual or group p
 1. Do not put functions (especially data fetching) in Constructor (the right place is in ComponentDidMount); √
 1. Define variables that will be in the state in the initial state; √
 1. Name your file the same as the thing you`re exporting from that file
+![Bad](https://i.imgur.com/jui59kt.png)
 1. Bad practice: √
 1. Discuss using Airbnb design/styling pattern; topic
 * example: button with props. 1kb and then grows to 33kb over time. 
@@ -72,9 +70,10 @@ Analysis paralysis (or paralysis by analysis) describes an individual or group p
 * logic;
 * events;
 1. .js vs .jsx extensions - facebook recommends to use .js instead of .jsx √ (.js)
-ZZZ
+![jsx citation](https://i.imgur.com/qk5fsW4.png)
 1. Index file for utils:
-ZZZ
+![Utils](https://i.imgur.com/tpdAqxv.png)
+![good](https://i.imgur.com/dxrU7bG.png)
 INSTEAD OF:
 ZZZ
 
