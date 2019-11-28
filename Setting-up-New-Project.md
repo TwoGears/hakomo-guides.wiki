@@ -1,9 +1,9 @@
 # React File Structure & Rules
 
-```
-“MOVE FILES AROUND UNTIL IT FEELS RIGHT”
-Dan Abramov
-```
+
+> “MOVE FILES AROUND UNTIL IT FEELS RIGHT”
+> Dan Abramov
+
 
 ## Advantages:
 * We don’t have to discuss and argue on project structure every time, instead we can focus on building the product;
@@ -34,9 +34,9 @@ Once your project begins to grow, you might want to introduce new concepts to it
   * limiting to a maximum of three or four nested folders in a project;
 * Don’t overthink it;
   * don’t spend more than 10 minutes on choosing a file structure. It may lead to Analysis paralysis* :)
-```
-Analysis paralysis (or paralysis by analysis) describes an individual or group process when overanalyzing or overthinking a situation can cause forward motion or decision-making to become "paralyzed", meaning that no solution or course of action is decided upon. A situation may be deemed as too complicated and a decision is never made, due to the fear that a potentially larger problem may arise.
-```
+
+> **Analysis paralysis** (or paralysis by analysis) describes an individual or group process when overanalyzing or overthinking a situation can cause forward motion or decision-making to become "paralyzed", meaning that no solution or course of action is decided upon. A situation may be deemed as too complicated and a decision is never made, due to the fear that a potentially larger problem may arise.
+
 
 **In general, it is a good idea to keep files that often change together close to each other. This principle is called “colocation”.**
 
