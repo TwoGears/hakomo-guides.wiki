@@ -18,16 +18,15 @@ Dan Abramov
 * Structure should be simple enough for new team members to quickly get onboard and dive into the project;
    
 ## Types of grouping
-### Grouping by File Concept (Perfect for small projects):
+### 1. By File (small projects):
 ![Concpet](https://i.imgur.com/485L5nd.png)
 
-### Grouping by Features
+### 2. By Features
 ![Features](https://i.imgur.com/4XAohKs.png)
 
-### Grouping by Views/Routes
+### 3. By Views/Routes (**Hakomo way**)
 Once your project begins to grow, you might want to introduce new concepts to it. It could be natural to introduce a concept, such as "feature", between the views and the components.
 ![View/Routes](https://i.imgur.com/iy5NBqB.png)
-
 
 ### What to have in mind when create our project structure:
 * Avoid too much nesting;
