@@ -13,7 +13,8 @@
     <Profile />
 </Suspense>
 ```
-
+## Completed Topics
+* Setting up New Project
 
 
 ## Ideas For Topic
@@ -23,9 +24,12 @@
 * Axios Vs Fetch
 * Formik vs Redux Form
 * Server Rendering
+* Styling
 
 
-## Ideas for meetings
+
+
+## Ideas for making meetings better
 * to try and show real examples
 
 
