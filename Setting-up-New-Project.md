@@ -75,7 +75,7 @@ Analysis paralysis (or paralysis by analysis) describes an individual or group p
 ![Utils](https://i.imgur.com/tpdAqxv.png)
 ![good](https://i.imgur.com/dxrU7bG.png)
 INSTEAD OF:
-ZZZ
+![bad](https://i.imgur.com/DpIp8J2.png)
 
 1. Only Component’s file name should be in Pascal Case.
 1. If a component is placed in a separate folder, then the name of the folder and the name of component file should preferably be identical (folder not capitalized). This way when we search for files, we don’t get a list of index.js but the actual component files.
