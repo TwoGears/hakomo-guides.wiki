@@ -1,8 +1,8 @@
 
 
 **React Meetings**
-* [[React Guide]]
 * [[React Meetings]]
+
 
 **Intro**
 * [[Home]]
@@ -39,6 +39,7 @@
 * [[Angular]]
 * [[React Native]]
 * [[ReactJs]]
+* [[React Guide]]
 
 
 **Front-end tooling**
