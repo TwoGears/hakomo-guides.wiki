@@ -72,12 +72,13 @@ A good rule of thumb is:
 * logic;
 * events;
 1. .js vs .jsx extensions - facebook recommends to use .js instead of .jsx √ (.js)
-![jsx citation](https://i.imgur.com/qk5fsW4.png)
+<img src="https://i.imgur.com/qk5fsW4.png" width="50%" >
+
 1. Index file for utils:
-![Utils](https://i.imgur.com/tpdAqxv.png)
-![good](https://i.imgur.com/dxrU7bG.png)
+<img src="https://i.imgur.com/tpdAqxv.png" >
+<img src="https://i.imgur.com/dxrU7bG.png" >
 INSTEAD OF:
-![bad](https://i.imgur.com/DpIp8J2.png)
+<img src="https://i.imgur.com/DpIp8J2.png" >
 
 1. Only Component’s file name should be in Pascal Case.
 1. If a component is placed in a separate folder, then the name of the folder and the name of component file should preferably be identical (folder not capitalized). This way when we search for files, we don’t get a list of index.js but the actual component files.
