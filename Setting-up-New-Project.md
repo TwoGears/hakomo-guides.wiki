@@ -19,14 +19,15 @@
    
 ## Types of grouping
 ### 1. By File (small projects):
-![Concpet](https://i.imgur.com/485L5nd.png)
+<img src="https://i.imgur.com/485L5nd.png" width="50%" >
 
 ### 2. By Features
-![Features](https://i.imgur.com/4XAohKs.png)
+<img src="https://i.imgur.com/4XAohKs.png" width="50%" >
 
 ### 3. By Views/Routes (**Hakomo way**)
 Once your project begins to grow, you might want to introduce new concepts to it. It could be natural to introduce a concept, such as "feature", between the views and the components.
-![View/Routes](https://i.imgur.com/iy5NBqB.png)
+
+<img src="https://i.imgur.com/iy5NBqB.png" width="50%" >
 
 ### What to have in mind when create our project structure:
 * Avoid too much nesting;
@@ -37,8 +38,9 @@ Once your project begins to grow, you might want to introduce new concepts to it
 
 > **Analysis paralysis** (or paralysis by analysis) describes an individual or group process when overanalyzing or overthinking a situation can cause forward motion or decision-making to become "paralyzed", meaning that no solution or course of action is decided upon. A situation may be deemed as too complicated and a decision is never made, due to the fear that a potentially larger problem may arise.
 
+A good rule of thumb is:
 
-**In general, it is a good idea to keep files that often change together close to each other. This principle is called “colocation”.**
+> **Colocation** - it is a good idea to keep files that often change together close to each other
 
 
 ## Rules
@@ -47,8 +49,9 @@ Once your project begins to grow, you might want to introduce new concepts to it
 1. Use PropTypes and defaultProps; √
 1. Do not put functions (especially data fetching) in Constructor (the right place is in ComponentDidMount); √
 1. Define variables that will be in the state in the initial state; √
-1. Name your file the same as the thing you`re exporting from that file
-![Bad](https://i.imgur.com/jui59kt.png)
+1. Name your file the same as the thing you're exporting from that file
+<img src="https://i.imgur.com/jui59kt.png" width="25%"/>
+
 1. Bad practice: √
 1. Discuss using Airbnb design/styling pattern; topic
 * example: button with props. 1kb and then grows to 33kb over time. 
