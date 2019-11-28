@@ -1,5 +1,9 @@
 **Intro**
 
+**React Meetings**
+* [[React Guide]]
+* [[React Meetings]]
+
 * [[Home]]
 * [[Intro to MAC]]
 * [[Misc stuff]]
@@ -34,8 +38,7 @@
 * [[Angular]]
 * [[React Native]]
 * [[ReactJs]]
-* [[React Guide]]
-* [[React Meetings]]
+
 
 **Front-end tooling**
 * [[NVM-NPM-NODE]]
