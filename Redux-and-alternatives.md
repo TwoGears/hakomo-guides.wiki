@@ -24,10 +24,10 @@ It consists of four main building blocks:
 
 You should feel free to use Redux, but when you do, you should have a reason for it.
 Redux is useful if your component:
-      * Uses I/O like network or device APIs.
-      * Saves or loads state.
-      * Shares its state with non-child components.
-      * Deals with any business logic or data processing shared with other parts of the application.
+* Uses I/O like network or device APIs.
+* Saves or loads state.
+* Shares its state with non-child components.
+* Deals with any business logic or data processing shared with other parts of the application.
 
 Even though Redux solves our state management problem, it is really time-consuming to use, has a difficult learning curve, and introduces a whole new layer of complexity to our application.
 
