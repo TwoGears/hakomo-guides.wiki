@@ -13,10 +13,10 @@ Redux is used to manage the state of a React app in a centralized place. “Stat
 
 It consists of four main building blocks:
 
-* 1. A **single, centralized state** (i.e. a global JS object you could say) which is **not** directly accessible or mutable.
-* 2. **Reducer functions** that contain the logic to change and update the global state (by returning a new copy of the old state with all the required changes).
-* 3. **Actions** that can be dispatched to trigger a reducer function to run
-* 4. **Subscriptions** to get data out of the global state (e.g. to use it in React components)
+1. A **single, centralized state** (i.e. a global JS object you could say) which is **not** directly accessible or mutable.
+2. **Reducer functions** that contain the logic to change and update the global state (by returning a new copy of the old state with all the required changes).
+3. **Actions** that can be dispatched to trigger a reducer function to run
+4. **Subscriptions** to get data out of the global state (e.g. to use it in React components)
 
 ![Redux working structure](https://i.imgur.com/lnkkFJA.jpg)
 
@@ -152,7 +152,8 @@ But there is an important gotcha!
 
 The Context API (currently) is not built for high-frequency updates (quote of Sebastian Markbage, React Team), it’s not optimized for that. The react-redux people ran into this problem when they tried to switch to React Context internally in their package. 
 
-> My personal summary is that new context is ready to be used for low frequency unlikely updates (like locale/theme). It’s also good to use it in the same way as old context was used. I.e. for static values and then propagate updates through subscriptions. It’s not ready to be used as a replacement for all Flux-like state propagation. --- Sebastian Markbage 
+> My personal summary is that new context is ready to be used for low frequency unlikely updates (like locale/theme). It’s also good to use it in the same way as old context was used. I.e. for static values and then propagate updates through subscriptions. It’s not ready to be used as a replacement for all Flux-like state propagation. 
+> --- Sebastian Markbage 
 
 So for the moment, it seems like you might want to look into using React Context for low-frequency updates (e.g. theme changes, user authentication) but not use it for the general state management of your application. 
 
