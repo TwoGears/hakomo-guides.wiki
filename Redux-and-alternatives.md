@@ -8,6 +8,7 @@ By solving this, Redux, an open-source JavaScript library for managing applicati
 
 ## Do You Need Redux:
 [Link](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
+[Link2](https://medium.com/@fastphrase/when-to-use-redux-f0aa70b5b1e2)
 
 ## How Redux works:
 
