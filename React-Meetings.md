@@ -3,6 +3,7 @@
 * [[Setting up New Project]]
 * [[Redux and alternatives]] - Ivan (vs context)
 * Styling - Mishe
+* Production Deployment of React JS
 * GraphQL
 * Relay
 * Axios Vs Fetch
