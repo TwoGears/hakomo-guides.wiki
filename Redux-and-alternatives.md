@@ -6,6 +6,8 @@ This results in writing a ton of extra code, and giving components properties th
 
 By solving this, Redux, an open-source JavaScript library for managing application state, became the go-to solution for React developers.
 
+## Do You Need Redux:
+[Link](https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367)
 
 ## How Redux works:
 
