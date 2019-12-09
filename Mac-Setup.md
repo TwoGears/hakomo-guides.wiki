@@ -14,6 +14,7 @@
 * [Docker](https://www.docker.com/products/docker-desktop)
 * [Zeplin](https://zeplin.io/)
 * [Adobe Acrobat](https://get.adobe.com/uk/reader/)
+* [Postman](https://www.getpostman.com/)
 * Adobe Photoshop - ask Tedi
 * Adobe Illustrator - ask Tedi
 * Adobe XD - ask Tedi
