@@ -7,7 +7,7 @@
 
 3. **CSS Modules** - Essentially, in the CSS module approach, we have a normal CSS file with basic/local CSS class names which go through a CSS Modules Compiler and we get an altered CSS version with renamed CSS class names.
 ![CSS Modules 1](https://imgur.com/Jmewt3J.png)
-![CSS Modules 2](https://imgur.com/undefined.png)
+![CSS Modules 2](https://imgur.com/Y6LnmW2.png)
 [Images Link](https://www.pluralsight.com/guides/best-practices-styling-react-components)
 
 ## Best practices for styling in React
@@ -34,8 +34,8 @@ There are tons and tons of ways to use styling in React, but one way that looks 
 3. **Code Readability** - Automatically generated selectors significantly worsen code readability. This can be a huge concern for you if you regularly use your browser’s developer tools for debugging, but also for beginners, as it’s essential for them to understand the code they wrote.
 
 ## Airbnb Design System
-[Info](https://airbnb.design/building-a-visual-language/)
-[Video](https://www.youtube.com/watch?v=fHQ1WSx41CA)
+* [Info](https://airbnb.design/building-a-visual-language/)
+* [Video](https://www.youtube.com/watch?v=fHQ1WSx41CA)
 
 ## Top 3 libraries:
 1. [Styled Components](https://www.styled-components.com/)
