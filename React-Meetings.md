@@ -2,7 +2,7 @@
 * [[Concurrent Mode]]
 * [[Setting up New Project]]
 * [[Redux and alternatives]] - Ivan (vs context)
-* Styling - Mishe
+* [[React Styling]] - Mishe
 * Production Deployment of React JS
 * GraphQL
 * Relay
