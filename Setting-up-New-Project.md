@@ -101,4 +101,5 @@ INSTEAD OF:
 * testable code - tedi tell us
 * write tests (petar is not sure about it)
 * pull request
+* css in js
 
