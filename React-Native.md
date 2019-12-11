@@ -21,6 +21,11 @@ This is the toolkit for react native. Install globally:
 ## Step 4: XCODE
 https://itunes.apple.com/us/app/xcode/id497799835?mt=12
 
+Once it is installed:
+- open xcode preferences (CMD+,)
+- Location tab
+- Command line tools: select Xcode.... instead of nothing
+
 ## Step 5: Download the project that contains all setups
 ...
 
