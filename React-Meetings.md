@@ -10,6 +10,7 @@
 * Formik vs Redux Form
 * Server Rendering
 * Styling components with js
+* Typescript
 
 ## Ideas for making meetings better
 * to try and show real examples
