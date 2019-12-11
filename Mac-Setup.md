@@ -20,6 +20,8 @@
 * Adobe XD - ask Tedi
 * MS Office - ask Tedi
 * Sketch - ask Tedi
+* [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) - For React Native Development
+* [Android Studio](https://developer.android.com/studio) - For React Native Development
 
 # Terminal Setup
 - **launch terminal**
