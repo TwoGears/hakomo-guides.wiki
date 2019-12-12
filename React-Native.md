@@ -14,9 +14,9 @@ We will need brew. Type `brew` to check if you have it. If you don't - install i
 `brew install watchman`
 
 ## Step 3: React Native CLI
-This is the toolkit for react native. Install globally:
-
-`npm install -g react-native-cli`
+>If you previously installed a global react-native-cli package, please remove it as it may cause unexpected issues. [rn website](https://facebook.github.io/react-native/docs/getting-started)
+> DO NOT DO This is the toolkit for react native. Install globally:
+> DO NOT DO `npm install -g react-native-cli`
 
 ## Step 4: XCODE
 https://itunes.apple.com/us/app/xcode/id497799835?mt=12
