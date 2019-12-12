@@ -12,6 +12,7 @@
 * Styling components with js
 * Typescript
 * Testing - Tedi
+* [Component Factory](https://dev.to/shadid12/react-js-with-factory-pattern-building-complex-ui-with-ease-1ojf) for no endless imports
 
 ## Ideas for making meetings better
 * to try and show real examples
