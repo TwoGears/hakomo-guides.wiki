@@ -53,6 +53,9 @@
 * [[Visual Studio]]
 * [[Source tree]]
 
+** Windows Server **
+* [[Setup]]
+
 **GIT**
 * [[Workflow]]
 * [[Commands]]
