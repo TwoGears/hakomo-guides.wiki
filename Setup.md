@@ -14,6 +14,20 @@
 * Copy to server through remote desktop
 * Run > Custom.
 * On SQL Server Installation Center > "New SQL Server stand-alone installation.."
+* "Feature Selection" section > remove: 
+  * SQL Server Replication
+  * Machine Learning
+  * Full-Text
+  * Add: Client Tools Connectivity
+* "Database Engine Configuration" > Check "Mixed Mode"
+  * Set Password
+  * Click "Add Current User"
+
+## SSMS
+* Download and install SSMS - nothing special, you may need restart
+
+## Web Installer Platform
+* Download and install - nothing special
 
 ## IIS
 * Open Server Manager > Top right "Manage" > "Add Roles and Features"
