@@ -42,3 +42,23 @@
 
 # SETTINGS
 
+## Bindings
+Create Application Pool:
+* Right click, then add
+* Type domain of the website, hit enter
+
+Create a site:
+* Site Name: anything you want, usually domain.com or api.domain.com
+* Pool: Select the pool your created
+* Physical Path: C:\inetpub\YOUR_SITE_FOLDER
+
+Bindings:
+* Any request that comes to the server goes through the bindings and they decide to which app to send the request. 
+* No 2 bindings can be the same
+* If you don't have a domain, you can make a request
+
+| Situation   | Request | Min Settings that work   | Explanation   |
+|-------------|--------|-----|-------------------------------|
+| basic       | http://180.10.20.0/   <br> If you have a domain: <br>http://domain.com/ | IP: (empty -all) <br>Port: 80 <br>Host: (empty)    | Any request that comes through to server will be redirected her |   
+| No domain   | http://180.10.20.0/                                                | IP: (empty -all) <br>Port: 80 <br>Host: (empty)    | The request needs to be done with IP to reach the server        |   
+| With domain | http://domain.com/                                                 | IP: (empty -all) <br>Port: 80 <br>Host: domain.com | The request is directed by comparing the host/domain            |   
