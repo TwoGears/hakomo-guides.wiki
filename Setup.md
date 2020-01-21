@@ -62,3 +62,13 @@ Bindings:
 | basic       | http://180.10.20.0/   <br> If you have a domain: <br>http://domain.com/ | IP: (empty -all) <br>Port: 80 <br>Host: (empty)    | Any request that comes through to server will be redirected her |   
 | No domain   | http://180.10.20.0/                                                | IP: (empty -all) <br>Port: 80 <br>Host: (empty)    | The request needs to be done with IP to reach the server        |   
 | With domain | http://domain.com/                                                 | IP: (empty -all) <br>Port: 80 <br>Host: domain.com | The request is directed by comparing the host/domain            |   
+
+Publishing:
+
+Once you have the site running, we need to set visual studio to publish there.
+* Right click on your project > Publish
+  * Publish Method: Web Deploy
+  * Server: X.X.X.X (ip of the server)
+  * Site Name: The site name you configured in the IIS settings. Should be your desirable domain
+  * User/Pass: of the windows login
+  * Destination URL: X.X.X.X/swagger (Which URL to load after it is deployed)
