@@ -17,7 +17,7 @@
 * [Zeplin](https://zeplin.io/)
 * [Adobe Acrobat](https://get.adobe.com/uk/reader/)
 * [Postman](https://www.getpostman.com/downloads/)
-* [Node.js](https://nodejs.org/en/download/)
+* [Node.js](https://nodejs.org/en/download/) - 64Bit Installer, default options
 * Adobe Photoshop - ask Tedi
 * Adobe Illustrator - ask Tedi
 * Adobe XD - ask Tedi
