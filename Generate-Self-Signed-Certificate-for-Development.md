@@ -1,5 +1,9 @@
 # About
-This Guideline Shows How to Generate Self-Signed Ssl for Development and Install It on Your Operating System.
+This Guideline Shows How to Generate Self-Signed Ssl for Development and Install It on Your Operating System. We use 
+[this guideline](https://www.humankode.com/asp-net-core/develop-locally-with-https-self-signed-certificates-and-asp-net-core) as a starting point. 
+
+## Visual studio .Net core setup
+Follow guideline
 
 ## MacOS
 Follow [this guideline](https://www.humankode.com/asp-net-core/develop-locally-with-https-self-signed-certificates-and-asp-net-core).
