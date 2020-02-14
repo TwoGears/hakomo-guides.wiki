@@ -6,10 +6,10 @@ This Guideline Shows How to Generate Self-Signed Ssl for Development and Install
 Follow guideline
 
 ## MacOS
-Follow [this guideline](https://www.humankode.com/asp-net-core/develop-locally-with-https-self-signed-certificates-and-asp-net-core).
+Follow guideline
 
 ## Windows
-Generally we want to follow [this guideline](https://www.humankode.com/asp-net-core/develop-locally-with-https-self-signed-certificates-and-asp-net-core), but we need to make a modification in the first step so that 127.0.0.1 works in addition to 'localhost'. 
+We need to make a modification in the first step so that 127.0.0.1 works in addition to 'localhost'. 
 
 The full and correct steps for Windows are below:
 
