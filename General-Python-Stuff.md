@@ -15,3 +15,12 @@
 
 ### Install pip
 `curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py` then `python get-pip.py`
+
+### create Env
+`py -m venv env` where `env` is the name of the environment
+
+### Activating Env
+`source env/bin/activate`
+
+### Installing
+`pip install -r requirements.txt` from the folder where the requirements.txt file is
