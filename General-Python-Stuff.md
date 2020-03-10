@@ -1,0 +1,9 @@
+# Misc
+
+### How to check current version that is running in terminal:
+`python --version` 
+
+### How to check all version installed on mac:
+`which -a python python2 python2.7 python3 python3.6`
+
+> By default python/pip commands points to the first binary found in PATH environment variable depending what's actually installed
