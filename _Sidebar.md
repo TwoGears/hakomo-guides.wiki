@@ -78,6 +78,7 @@
 
 **Python**
 
+* [[General Python Stuff]]
 * [Python Style Guide (pep 0008)](https://www.python.org/dev/peps/pep-0008/)
 * [[Useful Python Libraries]]
 
