@@ -16,3 +16,5 @@
 - CMD+SHIFT+A opens applications (when in Finder)
 - screenshots: CMD+SHIFT+3, CMD+SHIFT+4 for specific area of the screen
 - Hide Dock CMD-OPTION-D
+- Go to Applications CMD-SHIFT-A
+- Go to Desktop CMD-SHIFT-D
