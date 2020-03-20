@@ -1,5 +1,6 @@
 - Menu is always on top, it only changes when you swap programs
 - CTRL on the mac is CMD (for copy paste)
+- for files, you can paste with CMD+OPTION+V to cut/paste instead of copy/paste 
 - CTRL+ALT+DELETE on the mac is CMD+option(alt) + ESC
 - you can use ALT+TAB => CMD tab
 - CTRL+TAB => CMD+~ changes the different windows of the same program (two Chrome windows for example)
