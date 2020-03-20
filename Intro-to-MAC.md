@@ -15,3 +15,4 @@
 - hold OPTION to jump words when in text
 - CMD+SHIFT+A opens applications (when in Finder)
 - screenshots: CMD+SHIFT+3, CMD+SHIFT+4 for specific area of the screen
+- Hide Dock CMD-OPTION-D
