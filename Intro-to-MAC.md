@@ -3,7 +3,7 @@
 - CTRL+ALT+DELETE on the mac is CMD+option(alt) + ESC
 - you can use ALT+TAB => CMD tab
 - CTRL+TAB => CMD+~ changes the different windows of the same program (two Chrome windows for example)
-- you don't ever minimize on mac! always use the hide fucntion CMD+H
+- you don't ever minimize on mac! always use the hide fucntion CMD+H. Or Hide all other apps CMD+SHIFT+H
 - ALT+F4 (closing a window) => CMD+W
 - in Finder, CMD+N gives you the equivalent of new еxplorer
 - rename => ENTER on a file
