@@ -5,16 +5,16 @@ to avoid that, keep a variable that tracks mounted state and update the state on
 ```
 
 export default function Comp(props){
-   let mounted = false;
+   let mounted = useRef(true);
    useEffect(()=>{
-      mounted = true;
+      
       //  If your effect returns a function, React will run it when it is time to clean up
       return ()=>{
-         mounted = false;
+          mounted.current = false;
       }
    }
    async function handleClick(){
-      if(mounted){
+      if(mounted.current){
         // set state.
       }
    }
