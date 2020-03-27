@@ -12,7 +12,7 @@ export default function Comp(props){
       return ()=>{
           mounted.current = false;
       }
-   }
+   ,[]}
    async function handleClick(){
       if(mounted.current){
         // set state.
