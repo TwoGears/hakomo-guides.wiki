@@ -31,6 +31,13 @@ Original guide, that is unfortunately outdated: https://medium.com/@sgroff04/con
 
 # Step 4: Flow
 
+Following [this](https://medium.com/react-native-training/getting-started-with-react-native-and-flow-d40f55746809) article it looks like all we need to do is install the right version. 
+
+React Native makes a file `.flowconfig`. Open it - you should see the version of Flow on the bottom. Use that version to install Flow:
+
+`npm i -D flow-bin@0.122.0` (and replace 0.122.0 with your version)
+
+### Old instructions
 `npm install flow-bin@0.93.0 @babel/preset-flow --save-dev`
 
 open the file `.babel.config.js` add `@babel/preset-flow` and below presets add `retainLines: true,` like that:
