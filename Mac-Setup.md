@@ -24,6 +24,12 @@
 * [Android Studio](https://developer.android.com/studio) - For React Native Development
 
 # Terminal Setup
+- **Catalina uses zh instead of bash.**
+
+to switch between them:
+
+`chsh -s /bin/bash` and `chsh -s /bin/zsh`
+
 - **launch terminal**
 - **Install vcprompt**
     - `$ mkdir bin`  
