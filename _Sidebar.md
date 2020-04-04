@@ -68,10 +68,11 @@
 * [[GoDaddy]]
 * [[CloudFlare]]
 
-**Android**
+**Android Deployment**
 * [Publishing on Android](http://ionicframework.com/docs/guide/publishing.html)
 
-**iOS**
+**iOS Deployment**
+* [[Overview]]
 * [[Certificates and Provisioning Profiles]]
 * [[TestFlight]]
 
