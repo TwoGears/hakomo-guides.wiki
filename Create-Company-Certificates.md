@@ -1,4 +1,3 @@
-## Certificates Development & Distribution 
 (Do not set up, should already be done for the company)
 
 These certify that you are who you are and you are allowed to do the things you do. 
