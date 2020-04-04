@@ -72,7 +72,7 @@
 * [Publishing on Android](http://ionicframework.com/docs/guide/publishing.html)
 
 **iOS Deployment**
-* [[Overview Of AppStore Setup]]
+* [[iOS Setup Overview]]
 * [[Certificates and Provisioning Profiles]]
 * [[TestFlight]]
 
