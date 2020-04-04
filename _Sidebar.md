@@ -73,8 +73,11 @@
 
 **iOS Deployment**
 * [[iOS Setup Overview]]
-* [[Certificates and Provisioning Profiles]]
 * [[TestFlight]]
+
+**Mobile applications with Ionic Framework**
+* [[Ionic cheatsheet]]
+* [Ionic seed](https://github.com/TwoGears/ionic-seed)
 
 
 **Python**
@@ -88,13 +91,6 @@
 * [Django Style Guide](https://docs.djangoproject.com/en/1.8/internals/contributing/writing-code/coding-style/)
 * [[Setting up a Django project]]
 * [[Useful Django Libraries]]
-
-**Mobile applications with Ionic Framework**
-
-* [[Ionic cheatsheet]]
-* [Ionic seed](https://github.com/TwoGears/ionic-seed)
-
-
 
 **Testing**
 
