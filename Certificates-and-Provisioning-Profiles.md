@@ -1,5 +1,49 @@
 # Development and distribution
 
+## Components
+- Certificates
+- Identifiers
+- Provisioning Profiles
+- App 
+
+## Identifiers
+This are the ID's for the apps. 
+
+1. Click new
+2. Fill Description and Bundle. Check Push and Maybe Apple Signin
+3. Click Register
+
+## Certificates Development & Distribution (Do not set up, should already be done for the company)
+These certify that you are who you are and you are allowed to do the things you do. 
+There are 3 interesting certificates: 
+- Apple Development/iOS App Development - Certificate used to develop an app
+- Apple Distribution/iOS Distribution - submission to Appstore for production
+- Apple Push Notification service SSL (Sandbox & Production) - sending pushes
+
+Use Xcode to generate the development and distribution certificates. 
+
+These should not be done anymore once setup for the company. 
+
+## Certificate for Push (Per App)
+Per app, you need to do a Push Certificate:
+Use CSR to generate Apple Push Certificate
+
+
+## Provisioning Profiles (Per App)
+*Requires App Id/Bundle*
+These files explain what the intended use of the app is. 
+
+If you want to use certain devices for testing, you need to add their identifiers to the provisioning profile for development. 
+
+The provisioning profile contains:
+- the App Id
+- the certificate
+- the phone identifiers
+
+If any of those change, new provisioning profile is needed. 
+
+Create Both Development And Production provisioning profiles. Download them. and double click them to add to XCODE.
+
 ## App IDs
 To make Provisioning Profiles, you need to have App ID. To make one:  
 
