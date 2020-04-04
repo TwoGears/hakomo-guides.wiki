@@ -10,3 +10,6 @@
 5. [[Create an App in iTnues Connect]]
 6. [[Create a Production Build and Upload]]
 7. Wait for approval
+
+# Misc
+1. [[Troubleshooting AppStore]]
