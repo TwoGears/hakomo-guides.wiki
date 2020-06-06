@@ -41,4 +41,4 @@ set up your vscode for development: [[VSCode + ESLint]]
 * Native Base: https://nativebase.io/
 
 # Yellow Warnings
-[React Native Yellow Warnings]
+[[React Native Yellow Warnings]]
