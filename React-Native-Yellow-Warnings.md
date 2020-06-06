@@ -1,4 +1,4 @@
-# This is a guid on solving react yellow warnings. 
+# This is a guide on solving react yellow warnings
 
 ## The ugly hack for things that can't be fixed ##
 ```
@@ -12,7 +12,8 @@ YellowBox.ignoreWarnings([
 
 ## Errors ##
 
-`Unable to find module for UIManager`
+- `Unable to find module for UIManager`
+
 
 I am not sure why this happens. Looks like it is still an open issue:
 https://github.com/facebook/react-native/pull/26861
@@ -30,8 +31,8 @@ The only possible solution i found is a hack in iOS `/AppDelegate.m`:
 ```
 I have not tested it yet. 
 
-
-`RCTBridge required dispatch_sync to load RCTDevLoadingView. this may lead to deadlocks`
+---
+- `RCTBridge required dispatch_sync to load RCTDevLoadingView. this may lead to deadlocks`
 
 as
 
