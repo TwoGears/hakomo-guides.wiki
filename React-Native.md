@@ -39,3 +39,6 @@ set up your vscode for development: [[VSCode + ESLint]]
 * Documentation: https://facebook.github.io/react-native/docs/getting-started
 * React Navigation: https://reactnavigation.org/
 * Native Base: https://nativebase.io/
+
+# Yellow Warnings
+[React Native Yellow Warnings]
