@@ -39,4 +39,4 @@ https://github.com/facebook/react-native/issues/16376
 ---
 - `Did not receive response to shouldStartLoad in time, defaulting to YES`
 
-This one comes from the WebView. 
+This one comes from the WebView. Blank project with WebView does not have that issue. 
