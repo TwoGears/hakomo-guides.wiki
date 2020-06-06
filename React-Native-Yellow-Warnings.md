@@ -34,5 +34,9 @@ I have not tested it yet.
 ---
 - `RCTBridge required dispatch_sync to load RCTDevLoadingView. this may lead to deadlocks`
 
-as
+https://github.com/facebook/react-native/issues/16376
 
+---
+- `Did not receive response to shouldStartLoad in time, defaulting to YES`
+
+This one comes from the WebView. 
