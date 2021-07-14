@@ -121,8 +121,8 @@ TypeScript has two main kinds of files:
 
 ## Disadvantages
 
-One more JavaScript to learn - It would be relatively easy for JS developers to learn TS. However, despite this similarity, they still need to invest time and effort in learning types and some TS-specific constructs. So, if your company plans to move to TypeScript and have JS devs with no previous experience with TS, they won’t hit 100% productivity immediately.
-More code to write - This has the potential of slowing down the development process. 
+* One more JavaScript to learn - It would be relatively easy for JS developers to learn TS. However, despite this similarity, they still need to invest time and effort in learning types and some TS-specific constructs. So, if your company plans to move to TypeScript and have JS devs with no previous experience with TS, they won’t hit 100% productivity immediately.
+* More code to write - This has the potential of slowing down the development process. 
 
 ## Best practices 
 * any - don’t use any as a type unless you are in the process of migrating a JavaScript project to TypeScript.
