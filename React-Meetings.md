@@ -8,6 +8,7 @@
 * Parcel
 * Relay
 * Axios Vs Fetch
+* useQuery
 * Formik vs Redux Form
 * Server Rendering
 * Styling components with js
