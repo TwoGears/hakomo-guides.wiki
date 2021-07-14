@@ -4,7 +4,8 @@
 * [[Redux and alternatives]] - Ivan (vs context)
 * [[React Styling]] - Mishe
 * Production Deployment of React JS - MgPePe
-* GraphQL - Lyubo?
+* GraphQL - Mishe
+* Parcel
 * Relay
 * Axios Vs Fetch
 * Formik vs Redux Form
