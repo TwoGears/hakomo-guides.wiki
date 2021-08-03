@@ -3,6 +3,7 @@
 * [[Setting up New Project]]
 * [[Redux and alternatives]] - Ivan (vs context)
 * [[React Styling]] - Mishe
+* [[Styled Components]]
 * Production Deployment of React JS - MgPePe
 * GraphQL - Mishe
 * Parcel
