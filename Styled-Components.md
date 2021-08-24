@@ -6,6 +6,9 @@ https://blog.logrocket.com/using-styled-components-in-typescript-a-tutorial-with
 ### Using Props:
 https://styled-components.com/docs/basics#adapting-based-on-props
 
+### Conditional Props:
+https://stackoverflow.com/questions/48502647/conditional-rendering-in-styled-components
+
 ### Extending:
 https://styled-components.com/docs/basics#extending-styles
 
