@@ -1,3 +1,43 @@
+# Table Of Contents
+1. [Types](#types)
+1. [Component PropTypes](#Component-PropTypes)
+1. [What is Typescript](#what-is-typescript)
+
+
+### Types
+- Children: 
+	```javascript
+	// good Generic
+	children: React.ReactNode
+        // explained: https://www.carlrippon.com/react-children-with-typescript/
+
+	// good if Element or string
+	children: JSX.Element
+                | JSX.Element[]
+                | string
+                | string[];
+
+	// good if Element only
+	children: JSX.Element
+                | JSX.Element[];
+
+	// bad
+	children: any
+	```
+## Component PropTypes
+- Standard: 
+	```javascript
+	// good 
+	interface PropTypes {
+		prop1: string;
+	}
+	export default ComponentName({prop1}:PropTypes):React.ReactNode{}
+
+	// bad
+	export default ComponentName({prop1}):React.ReactNode{}
+	```
+
+
 ## What is Typescript?
 
 TypeScript was created by Microsoft and was released in 2012 after two years of development.
