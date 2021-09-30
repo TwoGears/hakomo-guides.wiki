@@ -24,6 +24,16 @@
 	// bad
 	children: any
 	```
+
+- Functions: 
+	```javascript
+	// When not returning anything
+	function x ():void{}
+	
+	// When returning promise
+	function x ():Promise<string>{}
+	```
+
 ## Component PropTypes
 - Standard: 
 	```javascript
