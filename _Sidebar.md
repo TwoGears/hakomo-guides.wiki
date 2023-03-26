@@ -105,3 +105,6 @@
 * [[Black-box Test Design Techniques]]
 * [[Common Problems (HTML elements)]]
 * [[Useful links and tutorials]]
+
+** AI **
+* [[transcript]]
